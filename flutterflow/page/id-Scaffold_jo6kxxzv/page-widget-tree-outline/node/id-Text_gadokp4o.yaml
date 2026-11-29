@@ -1,0 +1,19 @@
+key: Text_gadokp4o
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: bsnb4s2d
+    selectable: false
+    textValue:
+      inputValue: 🥉
+    fontSizeValue:
+      inputValue: 24
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

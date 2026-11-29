@@ -1,0 +1,33 @@
+key: Button_r08353yp
+type: Button
+props:
+  button:
+    text:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: naa1w46m
+      textValue:
+        inputValue: Proxima
+      colorValue:
+        inputValue:
+          value: "4294967295"
+    borderRadius:
+      type: FF_BORDER_RADIUS_ALL
+      allValue:
+        inputValue: 0
+    innerPadding:
+      leftValue:
+        inputValue: 16
+      rightValue:
+        inputValue: 16
+    dimensions:
+      height:
+        pixelsValue:
+          inputValue: 35
+    elevationValue:
+      inputValue: 0
+    fillColorValue:
+      inputValue:
+        value: "4279863583"
+  responsiveVisibility:
+    phoneHidden: false

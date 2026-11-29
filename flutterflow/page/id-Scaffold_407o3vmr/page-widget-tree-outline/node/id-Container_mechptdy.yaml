@@ -1,0 +1,22 @@
+key: Container_mechptdy
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: Infinity
+      height:
+        pixelsValue:
+          inputValue: 1
+    boxDecoration:
+      colorValue:
+        inputValue:
+          value: "872415231"
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

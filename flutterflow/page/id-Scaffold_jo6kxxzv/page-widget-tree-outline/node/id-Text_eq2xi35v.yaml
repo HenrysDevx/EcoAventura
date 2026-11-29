@@ -1,0 +1,22 @@
+key: Text_eq2xi35v
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: 9ge4h9o0
+    selectable: false
+    textValue:
+      inputValue: Bronze
+    colorValue:
+      inputValue:
+        value: "4291657522"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,10 @@
+rootAction:
+  key: cnsxd30i
+  action:
+    key: jatp4ur1
+  followUpAction:
+    key: 62owluca
+    action:
+      key: g1f9lhfe
+trigger:
+  triggerType: ON_TAP

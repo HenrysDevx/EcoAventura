@@ -1,0 +1,17 @@
+key: Text_6mnqsgwc
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: mf0790i4
+    selectable: false
+    textValue:
+      inputValue: EcoAventura
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

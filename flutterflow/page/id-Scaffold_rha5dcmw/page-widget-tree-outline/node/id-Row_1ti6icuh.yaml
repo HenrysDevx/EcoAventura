@@ -1,0 +1,23 @@
+key: Row_1ti6icuh
+type: Row
+props:
+  row:
+    listSpacing: {}
+  padding:
+    type: FF_PADDING_ALL
+    leftValue:
+      inputValue: 10
+    topValue:
+      inputValue: 15
+    rightValue:
+      inputValue: 10
+    bottomValue:
+      inputValue: 15
+    allValue:
+      inputValue: 10
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+valueKey: {}

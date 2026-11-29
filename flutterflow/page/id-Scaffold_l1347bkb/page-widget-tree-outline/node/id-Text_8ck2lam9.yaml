@@ -1,0 +1,21 @@
+key: Text_8ck2lam9
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: 4n2g6jbf
+    selectable: false
+    textValue:
+      inputValue: Jogador
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  expanded:
+    expandedType: EXPANDED
+  opacity:
+    opacityValue:
+      inputValue: 1

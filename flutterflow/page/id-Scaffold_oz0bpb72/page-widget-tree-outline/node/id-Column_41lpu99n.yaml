@@ -1,0 +1,7 @@
+key: Column_41lpu99n
+type: Column
+props:
+  column:
+    primary: true
+  responsiveVisibility: {}
+name: socialLogins

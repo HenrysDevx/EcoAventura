@@ -1,0 +1,8 @@
+codemagicSettingsMap:
+  PROD:
+    appStoreSettings: {}
+    buildVersion:
+      buildVersion: 1.0.0
+    playStoreSettings:
+      playTrack: PRODUCTION
+      alias: mykey

@@ -1,0 +1,14 @@
+key: Text_o4d5td3d
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: z6srorwa
+    selectable: false
+    textValue:
+      inputValue: " João Santos"
+    fontWeightValue:
+      inputValue: w600
+  expanded:
+    expandedType: EXPANDED

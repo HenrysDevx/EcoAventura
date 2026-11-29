@@ -1,0 +1,21 @@
+key: Icon_r3kztn2h
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 24
+    colorValue:
+      inputValue:
+        value: "4281236786"
+    iconDataValue:
+      inputValue:
+        codePoint: 58173
+        family: MaterialIcons
+        name: info_outline
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

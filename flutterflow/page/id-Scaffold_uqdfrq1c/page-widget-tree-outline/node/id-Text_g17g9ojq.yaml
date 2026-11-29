@@ -1,0 +1,24 @@
+key: Text_g17g9ojq
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: 86f3bgfq
+    selectable: false
+    textValue:
+      inputValue: Cadastro de CEP
+    fontSizeValue:
+      inputValue: 20
+    colorValue:
+      inputValue:
+        value: "4294967295"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

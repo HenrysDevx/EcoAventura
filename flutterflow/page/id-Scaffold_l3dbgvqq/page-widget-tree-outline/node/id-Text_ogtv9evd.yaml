@@ -1,0 +1,23 @@
+key: Text_ogtv9evd
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: elraqzzo
+    selectable: false
+    textValue:
+      inputValue: Registre suas ações de economia de água e ajude o planeta!
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 12
+  opacity:
+    opacityValue:
+      inputValue: 1

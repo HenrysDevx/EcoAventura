@@ -1,0 +1,21 @@
+key: Icon_n5z3ogw6
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 32
+    colorValue:
+      inputValue:
+        value: "4291657522"
+    iconDataValue:
+      inputValue:
+        codePoint: 57900
+        family: MaterialIcons
+        name: emoji_events
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

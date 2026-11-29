@@ -1,0 +1,25 @@
+key: Column_5zca83ua
+type: Column
+props:
+  column:
+    mainAxisAlignment: main_axis_center
+    scrollable: false
+    primary: true
+    listSpacing: {}
+  padding:
+    type: FF_PADDING_ONLY
+    topValue:
+      inputValue: 170
+      mostRecentInputValue: 170
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: -1
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+name: scrollingContainer
+valueKey: {}

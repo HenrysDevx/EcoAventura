@@ -1,0 +1,26 @@
+key: Text_j05sixur
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: x94sibg0
+    selectable: false
+    textValue:
+      inputValue: QUIZ
+    fontSizeValue:
+      inputValue: 22
+    textAlignValue:
+      inputValue: ALIGN_START
+  alignment:
+    xValue:
+      inputValue: -3
+    yValue:
+      inputValue: 0
+  responsiveVisibility:
+    tabletHidden: false
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+valueKey: {}

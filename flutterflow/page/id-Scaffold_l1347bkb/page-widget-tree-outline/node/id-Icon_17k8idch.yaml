@@ -1,0 +1,21 @@
+key: Icon_17k8idch
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 20
+    colorValue:
+      inputValue:
+        value: "4294309365"
+    iconDataValue:
+      inputValue:
+        codePoint: 58874
+        family: MaterialIcons
+        name: star_border
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

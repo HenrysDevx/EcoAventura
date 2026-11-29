@@ -1,0 +1,16 @@
+key: Tab_itnoak2s
+type: Tab
+props:
+  tab:
+    text:
+      translationIdentifier:
+        key: 8eqrbj04
+      textValue:
+        inputValue: Log In
+        mostRecentInputValue: Log In
+  opacity:
+    opacityValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+    animatedOpacity: {}
+parameterValues: {}

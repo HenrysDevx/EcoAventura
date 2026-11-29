@@ -1,0 +1,26 @@
+key: Icon_4zpr6miu
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 24
+    colorValue:
+      inputValue:
+        value: "4280391411"
+    iconDataValue:
+      inputValue:
+        codePoint: 984482
+        family: MaterialIcons
+        name: water_drop
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

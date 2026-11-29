@@ -1,0 +1,16 @@
+name: EcoAventura1
+authPageInfo:
+  homePageNodeKey: Scaffold_407o3vmr
+  signInPageNodeKey: Scaffold_oz0bpb72
+appSettings:
+  advancedSettings:
+    canvasKitSettings: {}
+routingSettings:
+  enableRouting: true
+  pagesAreSubroutesOfRoot: false
+initialPageKeyRef:
+  key: Scaffold_407o3vmr
+allAppNames:
+  appNames:
+    PROD:
+      packageName: com.mycompany.ecoaventura1

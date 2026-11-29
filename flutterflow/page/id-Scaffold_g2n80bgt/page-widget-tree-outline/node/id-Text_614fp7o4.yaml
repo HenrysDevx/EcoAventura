@@ -1,0 +1,28 @@
+key: Text_614fp7o4
+type: Text
+props:
+  text:
+    themeStyle: BODY_LARGE
+    translationIdentifier:
+      key: xay6b1i0
+    selectable: false
+    textValue:
+      inputValue: Este recurso ainda está em desenvolvimento. Em breve você poderá aproveitá-lo!
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_TEXT
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 48
+  opacity:
+    opacityValue:
+      inputValue: 1

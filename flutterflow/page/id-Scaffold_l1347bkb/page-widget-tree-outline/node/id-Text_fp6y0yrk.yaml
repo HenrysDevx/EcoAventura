@@ -1,0 +1,27 @@
+key: Text_fp6y0yrk
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: seq40pvy
+    selectable: false
+    textValue:
+      inputValue: "2"
+    colorValue:
+      inputValue:
+        value: "4294967295"
+    fontWeightValue:
+      inputValue: w700
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 8
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

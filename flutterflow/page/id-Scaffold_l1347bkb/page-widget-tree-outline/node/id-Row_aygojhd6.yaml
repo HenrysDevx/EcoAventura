@@ -1,0 +1,20 @@
+key: Row_aygojhd6
+type: Row
+props:
+  row:
+    listSpacing:
+      spacingValue:
+        inputValue: 8
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 8
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,21 @@
+key: Icon_f4kt6e55
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 20
+    colorValue:
+      inputValue:
+        value: "4294967295"
+    iconDataValue:
+      inputValue:
+        codePoint: 58873
+        family: MaterialIcons
+        name: star
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

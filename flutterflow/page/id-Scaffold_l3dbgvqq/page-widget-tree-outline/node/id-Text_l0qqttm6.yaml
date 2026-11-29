@@ -1,0 +1,23 @@
+key: Text_l0qqttm6
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: fu4j546e
+    selectable: false
+    textValue:
+      inputValue: Você plantou uma árvore e contribuiu para um mundo melhor!
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 12
+  opacity:
+    opacityValue:
+      inputValue: 1

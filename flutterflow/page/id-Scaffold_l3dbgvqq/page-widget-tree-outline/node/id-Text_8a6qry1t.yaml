@@ -1,0 +1,25 @@
+key: Text_8a6qry1t
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: fswm99y5
+    selectable: false
+    textValue:
+      inputValue: Plantar uma árvore 🌱
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 12
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 12
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

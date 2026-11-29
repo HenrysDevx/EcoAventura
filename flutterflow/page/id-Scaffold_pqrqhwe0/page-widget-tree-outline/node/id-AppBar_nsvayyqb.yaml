@@ -1,0 +1,25 @@
+key: AppBar_nsvayyqb
+type: AppBar
+props:
+  appBar:
+    templateType: BACK_BUTTON_LEFT_TITLE
+    titleInFlexibleSpaceBar: false
+    defaultBackButtonValue:
+      inputValue: false
+      mostRecentInputValue: false
+    backgroundColorValue:
+      inputValue:
+        themeColor: PRIMARY_BACKGROUND
+      mostRecentInputValue:
+        themeColor: PRIMARY_BACKGROUND
+    elevationValue:
+      inputValue: 0
+      mostRecentInputValue: 0
+    centerTitleValue:
+      inputValue: false
+      mostRecentInputValue: false
+  opacity:
+    opacityValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+parameterValues: {}

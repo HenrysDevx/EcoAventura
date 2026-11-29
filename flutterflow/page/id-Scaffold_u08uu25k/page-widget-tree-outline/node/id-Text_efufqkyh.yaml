@@ -1,0 +1,13 @@
+key: Text_efufqkyh
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: ac3fk0mw
+    selectable: false
+    textValue:
+      inputValue: Zona Norte
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT

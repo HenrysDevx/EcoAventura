@@ -1,0 +1,22 @@
+key: Text_r4ut9ckp
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: bzto2j4q
+    selectable: false
+    textValue:
+      inputValue: Missões Individuais
+    colorValue:
+      inputValue:
+        value: "4294967295"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

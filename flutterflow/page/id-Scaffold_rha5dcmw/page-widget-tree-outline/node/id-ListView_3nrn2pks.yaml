@@ -1,0 +1,43 @@
+key: ListView_3nrn2pks
+type: ListView
+props:
+  listView:
+    axis: FF_AXIS_VERTICAL
+    primary: true
+    shrinkWrapValue:
+      inputValue: true
+  padding:
+    type: FF_PADDING_ONLY
+    topValue:
+      inputValue: 20
+  emptyListWidget:
+    show: false
+generatorVariable:
+  identifier:
+    name: opcao
+  variable:
+    source: LOCAL_STATE
+    baseVariable:
+      localState:
+        fieldIdentifier:
+          name: quizQuestoes
+          key: w7alczik
+        stateVariableType: APP_STATE
+    operations:
+      - listItemAtIndex:
+          type: SPECIFIED
+          index:
+            variable:
+              source: LOCAL_STATE
+              baseVariable:
+                localState:
+                  fieldIdentifier:
+                    name: indicedeperguntaatual
+                    key: y1rof
+                  stateVariableType: WIDGET_CLASS_STATE
+              nodeKeyRef:
+                key: Scaffold_rha5dcmw
+      - accessDataStructField:
+          fieldIdentifier:
+            name: opcoes
+            key: w8he2

@@ -1,0 +1,15 @@
+key: Icon_oof8gxae
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 20
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_TEXT
+    iconDataValue:
+      inputValue:
+        codePoint: 983503
+        family: MaterialIcons
+        matchTextDirection: false
+        name: star_border_rounded

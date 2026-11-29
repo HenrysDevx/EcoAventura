@@ -1,0 +1,21 @@
+key: Column_ugxbggt3
+type: Column
+props:
+  column:
+    scrollable: false
+    primary: true
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 24
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

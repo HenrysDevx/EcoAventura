@@ -1,0 +1,21 @@
+key: Text_v2kqml93
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: vlfcw86q
+    selectable: false
+    textValue:
+      inputValue: Contato
+    fontSizeValue:
+      inputValue: 18
+    fontWeightValue:
+      inputValue: w700
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

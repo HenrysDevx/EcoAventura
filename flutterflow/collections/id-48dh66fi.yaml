@@ -1,0 +1,10 @@
+identifier:
+  name: photos
+  key: 48dh66fi
+fields:
+  Image:
+    identifier:
+      name: Image
+    dataType:
+      scalarType: ImagePath
+description: ""

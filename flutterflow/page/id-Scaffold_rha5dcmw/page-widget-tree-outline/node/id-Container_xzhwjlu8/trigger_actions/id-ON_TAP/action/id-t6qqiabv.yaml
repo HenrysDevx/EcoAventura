@@ -1,0 +1,10 @@
+localStateUpdate:
+  updates:
+    - fieldIdentifier:
+        key: wb5hb
+      increment:
+        inputValue:
+          serializedValue: "1"
+  updateType: WIDGET
+  stateVariableType: WIDGET_CLASS_STATE
+key: t6qqiabv

@@ -1,0 +1,22 @@
+key: Text_bocykpcj
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: 07u8ug21
+    selectable: false
+    textValue:
+      inputValue: Pontuação
+    colorValue:
+      inputValue:
+        value: "4281236786"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,18 @@
+key: Text_gtvv2zst
+type: Text
+props:
+  text:
+    themeStyle: DISPLAY_SMALL
+    translationIdentifier:
+      key: 8v1cdfbl
+    textValue:
+      inputValue: Voltar
+    fontSizeValue:
+      inputValue: 16
+      mostRecentInputValue: 16
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 4
+      mostRecentInputValue: 4
+  platformType: MATERIAL

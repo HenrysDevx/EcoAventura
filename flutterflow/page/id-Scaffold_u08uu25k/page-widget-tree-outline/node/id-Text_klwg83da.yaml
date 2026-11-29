@@ -1,0 +1,10 @@
+key: Text_klwg83da
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: muggrwwn
+    selectable: false
+    textValue:
+      inputValue: 🏙️

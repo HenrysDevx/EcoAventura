@@ -1,0 +1,21 @@
+key: Icon_sq34xwy4
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 24
+    colorValue:
+      inputValue:
+        value: "4281236786"
+    iconDataValue:
+      inputValue:
+        codePoint: 61464
+        family: MaterialIcons
+        name: email_outlined
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

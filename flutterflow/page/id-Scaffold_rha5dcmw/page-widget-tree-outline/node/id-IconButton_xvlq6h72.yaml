@@ -1,0 +1,33 @@
+key: IconButton_xvlq6h72
+type: IconButton
+props:
+  iconButton:
+    buttonSize:
+      pixelsValue:
+        inputValue: 52.111111111111086
+    borderRadiusValue:
+      inputValue: 8
+    iconValue:
+      inputValue:
+        sizeValue:
+          inputValue: 24
+        colorValue:
+          inputValue:
+            value: "4278190080"
+        iconDataValue:
+          inputValue:
+            codePoint: 57490
+            family: MaterialIcons
+            matchTextDirection: true
+            name: arrow_back
+  alignment:
+    xValue:
+      inputValue: -1
+    yValue:
+      inputValue: 0
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+valueKey: {}

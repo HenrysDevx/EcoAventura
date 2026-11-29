@@ -1,0 +1,26 @@
+key: Icon_al30hbar
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 24
+    colorValue:
+      inputValue:
+        value: "4283215696"
+    iconDataValue:
+      inputValue:
+        codePoint: 58623
+        family: MaterialIcons
+        name: quiz
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

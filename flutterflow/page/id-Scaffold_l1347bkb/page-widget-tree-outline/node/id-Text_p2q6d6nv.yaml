@@ -1,0 +1,24 @@
+key: Text_p2q6d6nv
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    translationIdentifier:
+      key: v2qj3oea
+    selectable: false
+    textValue:
+      inputValue: +25 pts
+    colorValue:
+      inputValue:
+        value: "4278228616"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    leftValue:
+      inputValue: 4
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 4
+    bottomValue:
+      inputValue: 0

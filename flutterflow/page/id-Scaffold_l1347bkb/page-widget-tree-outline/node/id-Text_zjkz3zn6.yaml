@@ -1,0 +1,12 @@
+key: Text_zjkz3zn6
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: uv3je99v
+    selectable: false
+    textValue:
+      inputValue: 85 pts
+    fontWeightValue:
+      inputValue: w600

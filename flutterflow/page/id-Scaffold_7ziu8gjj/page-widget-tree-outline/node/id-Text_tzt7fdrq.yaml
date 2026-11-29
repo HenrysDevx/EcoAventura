@@ -1,0 +1,22 @@
+key: Text_tzt7fdrq
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: 3ifibzzc
+    selectable: false
+    textValue:
+      inputValue: 1.250 pontos
+    colorValue:
+      inputValue:
+        value: "4281236786"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

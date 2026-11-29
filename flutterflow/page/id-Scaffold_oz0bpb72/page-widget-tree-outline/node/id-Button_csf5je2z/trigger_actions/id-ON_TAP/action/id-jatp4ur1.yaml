@@ -1,0 +1,11 @@
+auth:
+  type: CREATE_ACCOUNT
+  provider: EMAIL
+  emailFieldKeyRef:
+    key: TextField_733wvj92
+  passwordFieldKeyRef:
+    key: TextField_0uwfvinm
+  confirmPasswordFieldKeyRef:
+    key: ""
+  disableAutoNavigate: true
+key: jatp4ur1

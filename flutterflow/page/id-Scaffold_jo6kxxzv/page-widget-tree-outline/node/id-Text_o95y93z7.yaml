@@ -1,0 +1,22 @@
+key: Text_o95y93z7
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: 8nre0ry2
+    selectable: false
+    textValue:
+      inputValue: Prata
+    colorValue:
+      inputValue:
+        value: "4290822336"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

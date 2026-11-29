@@ -1,0 +1,22 @@
+key: Text_z1shl6vf
+type: Text
+props:
+  text:
+    themeStyle: LABEL_MEDIUM
+    translationIdentifier:
+      key: ondys5t2
+    selectable: false
+    textValue:
+      inputValue: "Fico feliz em vê-lo novamente, so não vai esquecer a senha!"
+    textAlignValue:
+      inputValue: ALIGN_START
+  padding:
+    type: FF_PADDING_ONLY
+    topValue:
+      inputValue: 4
+      mostRecentInputValue: 4
+    bottomValue:
+      inputValue: 24
+      mostRecentInputValue: 24
+  responsiveVisibility: {}
+parameterValues: {}

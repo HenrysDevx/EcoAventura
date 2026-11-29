@@ -1,0 +1,22 @@
+key: Text_vhwheya3
+type: Text
+props:
+  text:
+    themeStyle: LABEL_MEDIUM
+    translationIdentifier:
+      key: zlar64yq
+    selectable: false
+    textValue:
+      inputValue: Ei você não esta logado que tal iniciarmos essa etapa!
+    textAlignValue:
+      inputValue: ALIGN_START
+  padding:
+    type: FF_PADDING_ONLY
+    topValue:
+      inputValue: 4
+      mostRecentInputValue: 4
+    bottomValue:
+      inputValue: 24
+      mostRecentInputValue: 24
+  responsiveVisibility: {}
+parameterValues: {}

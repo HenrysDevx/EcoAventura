@@ -1,0 +1,19 @@
+key: Text_4ipw34fo
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_SMALL
+    translationIdentifier:
+      key: r9s69m7q
+    selectable: false
+    textValue:
+      inputValue: Aprenda Brincando!
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

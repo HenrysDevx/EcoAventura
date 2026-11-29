@@ -1,0 +1,14 @@
+key: Text_2rt7pvzk
+type: Text
+props:
+  text:
+    themeStyle: LABEL_SMALL
+    translationIdentifier:
+      key: llyupex3
+    selectable: false
+    textValue:
+      inputValue: nível 4
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_TEXT
+  padding: {}

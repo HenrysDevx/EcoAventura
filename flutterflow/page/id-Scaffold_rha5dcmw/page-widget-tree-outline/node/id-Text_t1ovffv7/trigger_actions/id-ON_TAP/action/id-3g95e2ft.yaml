@@ -1,0 +1,21 @@
+localStateUpdate:
+  updates:
+    - fieldIdentifier:
+        key: ryu0d
+      setValue:
+        inputValue:
+          serializedValue: "true"
+    - fieldIdentifier:
+        key: t24lt
+      setValue:
+        variable:
+          source: GENERATOR_VARIABLE
+          baseVariable:
+            generatorVariable: {}
+          operations:
+            - indexInList: {}
+          nodeKeyRef:
+            key: ListView_3nrn2pks
+  updateType: WIDGET
+  stateVariableType: WIDGET_CLASS_STATE
+key: 3g95e2ft

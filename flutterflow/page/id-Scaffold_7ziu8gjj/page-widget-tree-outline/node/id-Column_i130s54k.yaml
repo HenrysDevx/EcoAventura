@@ -1,0 +1,24 @@
+key: Column_i130s54k
+type: Column
+props:
+  column:
+    scrollable: true
+    primary: true
+    listSpacing:
+      spacingValue:
+        inputValue: 24
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 32
+  opacity:
+    opacityValue:
+      inputValue: 1

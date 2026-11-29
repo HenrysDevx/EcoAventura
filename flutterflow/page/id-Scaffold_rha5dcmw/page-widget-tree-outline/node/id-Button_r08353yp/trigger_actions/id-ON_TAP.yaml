@@ -1,0 +1,59 @@
+rootAction:
+  key: 1wzeucdt
+  conditionActions:
+    falseAction:
+      key: xjirrx4k
+      action:
+        key: nh90jxec
+    trueActions:
+      - condition:
+          variable:
+            source: FUNCTION_CALL
+            functionCall:
+              values:
+                - variable:
+                    source: LOCAL_STATE
+                    baseVariable:
+                      localState:
+                        fieldIdentifier:
+                          name: indicedeperguntaatual
+                          key: y1rof
+                        stateVariableType: WIDGET_CLASS_STATE
+                    nodeKeyRef:
+                      key: Scaffold_rha5dcmw
+                - variable:
+                    source: LOCAL_STATE
+                    baseVariable:
+                      localState:
+                        fieldIdentifier:
+                          name: quizQuestoes
+                          key: w7alczik
+                        stateVariableType: APP_STATE
+                    operations:
+                      - listNumItems: {}
+              codeExpression:
+                arguments:
+                  - identifier:
+                      name: currentIndex
+                    dataType:
+                      scalarType: Integer
+                      nonNullable: true
+                  - identifier:
+                      name: totalQuestion
+                    dataType:
+                      scalarType: Integer
+                      nonNullable: true
+                returnParameter:
+                  dataType:
+                    scalarType: Boolean
+                    nonNullable: true
+                expression: currentIndex >= totalQuestion-1
+                valid: true
+        trueAction:
+          key: c2xtv8al
+          action:
+            key: 3i1ajue8
+    hasMultiConditions: false
+    key: ftje28n2
+trigger:
+  triggerType: ON_TAP

@@ -1,0 +1,65 @@
+node:
+  key: Scaffold_rha5dcmw
+  appBar:
+    key: AppBar_ath5hdui
+    leading:
+      key: Row_ctzd084i
+      children:
+        - key: IconButton_xvlq6h72
+    title:
+      key: Row_cd2nmm0o
+      children:
+        - key: Text_j05sixur
+  body:
+    key: Column_htqdipfe
+    children:
+      - key: Column_1epr0lo3
+        children:
+          - key: Row_fs2vj5tp
+            children:
+              - key: Container_l16kyksz
+                children:
+                  - key: Column_42jzvpjq
+                    children:
+                      - key: Row_ea1ua0na
+                        children:
+                          - key: RichText_apafxngt
+                            children:
+                              - key: RichTextSpan_wphznkx0
+                              - key: RichTextSpan_bmgmoc4u
+                              - key: RichTextSpan_cfj29bv0
+                      - key: ListView_3nrn2pks
+                        children:
+                          - key: Container_xzhwjlu8
+                            children:
+                              - key: Row_1ti6icuh
+                                children:
+                                  - key: Text_t1ovffv7
+                      - key: Row_pmth3203
+                        children:
+                          - key: Button_r08353yp
+                      - key: Row_bc36be56
+                        children:
+                          - key: RichText_iywuuugm
+                            children:
+                              - key: RichTextSpan_vy0koh4n
+                              - key: RichTextSpan_gljst5ge
+                              - key: RichTextSpan_q16c6845
+                              - key: RichTextSpan_v9eub1yc
+          - key: Row_ibko927f
+            children:
+              - key: Container_3i47r6hd
+                children:
+                  - key: Column_u1827u00
+                    children:
+                      - key: Row_zfuuvl33
+                        children:
+                          - key: RichText_ayjox2ao
+                            children:
+                              - key: RichTextSpan_rbzfxalw
+                              - key: RichTextSpan_syk8u7h3
+                              - key: RichTextSpan_qpykwusg
+                              - key: RichTextSpan_kfebafpd
+                      - key: Row_6qvvikc4
+                        children:
+                          - key: Button_0j4vkl9b

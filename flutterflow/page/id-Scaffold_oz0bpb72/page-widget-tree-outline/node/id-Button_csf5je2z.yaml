@@ -1,0 +1,71 @@
+key: Button_csf5je2z
+type: Button
+props:
+  button:
+    text:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: s6kaz2an
+      textValue:
+        inputValue: Vamos Começar
+      colorValue:
+        inputValue:
+          value: "4294967295"
+        mostRecentInputValue:
+          value: "4294967295"
+    borderRadius:
+      type: FF_BORDER_RADIUS_ALL
+      topLeftValue:
+        inputValue: 40
+        mostRecentInputValue: 40
+      topRightValue:
+        inputValue: 40
+        mostRecentInputValue: 40
+      bottomLeftValue:
+        inputValue: 40
+        mostRecentInputValue: 40
+      bottomRightValue:
+        inputValue: 40
+        mostRecentInputValue: 40
+      allValue:
+        inputValue: 40
+        mostRecentInputValue: 40
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 230
+          mostRecentInputValue: 230
+      height:
+        pixelsValue:
+          inputValue: 52
+          mostRecentInputValue: 52
+    elevationValue:
+      inputValue: 3
+      mostRecentInputValue: 3
+    fillColorValue:
+      inputValue:
+        value: "4281236786"
+    borderColorValue:
+      inputValue:
+        value: "0"
+      mostRecentInputValue:
+        value: "0"
+    borderWidthValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+  padding:
+    type: FF_PADDING_ONLY
+    bottomValue:
+      inputValue: 16
+      mostRecentInputValue: 16
+  alignment:
+    xValue:
+      inputValue: 0
+      mostRecentInputValue: 0
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+parameterValues: {}
+valueKey: {}

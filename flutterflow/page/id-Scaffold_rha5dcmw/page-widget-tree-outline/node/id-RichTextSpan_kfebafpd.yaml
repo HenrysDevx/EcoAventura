@@ -1,0 +1,25 @@
+key: RichTextSpan_kfebafpd
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: rm6zea6s
+      textValue:
+        variable:
+          source: LOCAL_STATE
+          baseVariable:
+            localState:
+              fieldIdentifier:
+                name: quizQuestoes
+                key: w7alczik
+              stateVariableType: APP_STATE
+          operations:
+            - listNumItems: {}
+        mostRecentInputValue: "5"
+      fontSizeValue:
+        inputValue: 14
+      colorValue:
+        inputValue:
+          value: "4278190080"

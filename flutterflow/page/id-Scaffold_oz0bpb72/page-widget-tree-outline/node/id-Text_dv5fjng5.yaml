@@ -1,0 +1,14 @@
+key: Text_dv5fjng5
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: 76m6mjsx
+    selectable: false
+    textValue:
+      inputValue: Criar Conta
+    textAlignValue:
+      inputValue: ALIGN_START
+  responsiveVisibility: {}
+parameterValues: {}

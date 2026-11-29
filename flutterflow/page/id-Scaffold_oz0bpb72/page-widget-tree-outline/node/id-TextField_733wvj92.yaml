@@ -1,0 +1,115 @@
+key: TextField_733wvj92
+type: TextField
+props:
+  padding:
+    type: FF_PADDING_ONLY
+    bottomValue:
+      inputValue: 16
+      mostRecentInputValue: 16
+  textField:
+    textStyle:
+      themeStyle: BODY_LARGE
+    inputDecoration:
+      inputBorderType: outline
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        topLeftValue:
+          inputValue: 40
+          mostRecentInputValue: 40
+        topRightValue:
+          inputValue: 40
+          mostRecentInputValue: 40
+        bottomLeftValue:
+          inputValue: 40
+          mostRecentInputValue: 40
+        bottomRightValue:
+          inputValue: 40
+          mostRecentInputValue: 40
+        allValue:
+          inputValue: 40
+          mostRecentInputValue: 40
+      contentPadding:
+        type: FF_PADDING_ALL
+        leftValue:
+          inputValue: 24
+          mostRecentInputValue: 24
+        topValue:
+          inputValue: 24
+          mostRecentInputValue: 24
+        rightValue:
+          inputValue: 24
+          mostRecentInputValue: 24
+        bottomValue:
+          inputValue: 24
+          mostRecentInputValue: 24
+        allValue:
+          inputValue: 24
+          mostRecentInputValue: 24
+      labelStyle:
+        themeStyle: LABEL_LARGE
+      labelText:
+        translationIdentifier:
+          key: yneno581
+        textValue:
+          inputValue: Email
+          mostRecentInputValue: Email
+      hintText: {}
+      borderColorValue:
+        inputValue:
+          themeColor: ALTERNATE
+        mostRecentInputValue:
+          themeColor: ALTERNATE
+      filledValue:
+        inputValue: true
+        mostRecentInputValue: true
+      fillColorValue:
+        inputValue:
+          themeColor: SECONDARY_BACKGROUND
+        mostRecentInputValue:
+          themeColor: SECONDARY_BACKGROUND
+      borderWidthValue:
+        inputValue: 2
+        mostRecentInputValue: 2
+      errorBorderColorValue:
+        inputValue:
+          themeColor: ERROR
+        mostRecentInputValue:
+          themeColor: ERROR
+      focusBorderColorValue:
+        inputValue:
+          themeColor: PRIMARY
+        mostRecentInputValue:
+          themeColor: PRIMARY
+    keyboardType: EMAIL_ADDRESS
+    width:
+      pixelsValue:
+        inputValue: Infinity
+        mostRecentInputValue: Infinity
+    autoFillHint: EMAIL
+    submitType: SUBMIT_TYPE_NONE
+    maxLinesValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+    autofocusValue:
+      inputValue: true
+      mostRecentInputValue: true
+    leadingIconValue:
+      inputValue: {}
+    trailingIconValue:
+      inputValue:
+        sizeValue:
+          inputValue: 22
+          mostRecentInputValue: 22
+        colorValue:
+          inputValue:
+            value: "4285887861"
+          mostRecentInputValue:
+            value: "4285887861"
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+name: emailAddress_Create
+parameterValues: {}
+valueKey: {}

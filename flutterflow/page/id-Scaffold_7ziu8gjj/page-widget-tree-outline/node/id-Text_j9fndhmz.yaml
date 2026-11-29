@@ -1,0 +1,20 @@
+key: Text_j9fndhmz
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    translationIdentifier:
+      key: nl7zixk8
+    selectable: false
+    textValue:
+      inputValue: 5 desafios
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_TEXT
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

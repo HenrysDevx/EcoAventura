@@ -1,0 +1,18 @@
+key: Column_80q0yenm
+type: Column
+props:
+  column:
+    scrollable: false
+    primary: true
+    listSpacing:
+      spacingValue:
+        inputValue: 16
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

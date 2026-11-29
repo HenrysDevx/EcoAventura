@@ -1,0 +1,13 @@
+key: Text_d1rndy2q
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: sb0m1jp9
+    selectable: false
+    textValue:
+      inputValue: Zona Sul
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT

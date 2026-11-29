@@ -1,0 +1,13 @@
+key: Text_wq1zxen9
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: 1fdg1sx0
+    selectable: false
+    textValue:
+      inputValue: Zona Sudeste
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT

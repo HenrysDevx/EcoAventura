@@ -1,0 +1,6 @@
+key: RichText_apafxngt
+type: RichText
+props:
+  richText:
+    textStyle:
+      themeStyle: BODY_MEDIUM

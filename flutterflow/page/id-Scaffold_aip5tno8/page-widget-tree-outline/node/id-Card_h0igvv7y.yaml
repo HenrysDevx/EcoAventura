@@ -1,0 +1,26 @@
+key: Card_h0igvv7y
+type: Card
+props:
+  card:
+    borderRadius:
+      type: FF_BORDER_RADIUS_ALL
+      allValue:
+        inputValue: 12
+    elevationValue:
+      inputValue: 2
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_BACKGROUND
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 12
+  opacity:
+    opacityValue:
+      inputValue: 1

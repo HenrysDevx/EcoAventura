@@ -1,0 +1,22 @@
+key: Column_qx5sakfz
+type: Column
+props:
+  column:
+    crossAxisAlignment: cross_axis_center
+    scrollable: false
+    primary: true
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 40
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

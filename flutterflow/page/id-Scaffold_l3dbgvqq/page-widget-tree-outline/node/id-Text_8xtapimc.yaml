@@ -1,0 +1,23 @@
+key: Text_8xtapimc
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: w1pgblku
+    selectable: false
+    textValue:
+      inputValue: Complete quizzes sobre sustentabilidade para ganhar pontos extras!
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 12
+  opacity:
+    opacityValue:
+      inputValue: 1

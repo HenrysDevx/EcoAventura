@@ -1,0 +1,12 @@
+key: Row_8ajdj5dv
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_space_between
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 16
+  opacity:
+    opacityValue:
+      inputValue: 1

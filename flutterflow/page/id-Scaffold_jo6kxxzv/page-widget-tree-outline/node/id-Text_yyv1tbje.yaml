@@ -1,0 +1,19 @@
+key: Text_yyv1tbje
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: mx831nh3
+    selectable: false
+    textValue:
+      inputValue: "Zona atribuída: "
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

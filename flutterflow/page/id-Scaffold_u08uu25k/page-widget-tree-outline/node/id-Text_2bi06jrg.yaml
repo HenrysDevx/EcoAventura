@@ -1,0 +1,14 @@
+key: Text_2bi06jrg
+type: Text
+props:
+  text:
+    themeStyle: LABEL_SMALL
+    translationIdentifier:
+      key: gkur49e2
+    selectable: false
+    textValue:
+      inputValue: nível 3
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_TEXT
+  padding: {}

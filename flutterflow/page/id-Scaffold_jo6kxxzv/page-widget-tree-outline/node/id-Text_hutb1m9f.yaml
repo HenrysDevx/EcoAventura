@@ -1,0 +1,21 @@
+key: Text_hutb1m9f
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    selectable: false
+    textValue:
+      variable:
+        source: FIREBASE_AUTH_USER
+        defaultValue:
+          serializedValue: "[Nome de Usuario]"
+        baseVariable:
+          auth:
+            property: DISPLAY_NAME
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

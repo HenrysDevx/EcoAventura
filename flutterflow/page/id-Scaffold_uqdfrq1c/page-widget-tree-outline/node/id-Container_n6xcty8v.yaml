@@ -1,0 +1,33 @@
+key: Container_n6xcty8v
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: Infinity
+    boxDecoration:
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 8
+      boxShadow:
+        blurRadiusValue:
+          inputValue: 4
+        colorValue:
+          inputValue:
+            value: "855638016"
+        dxValue:
+          inputValue: 0
+        dyValue:
+          inputValue: 2
+      colorValue:
+        inputValue:
+          themeColor: SECONDARY_BACKGROUND
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 16
+  opacity:
+    opacityValue:
+      inputValue: 1

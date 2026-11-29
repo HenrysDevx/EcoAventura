@@ -1,0 +1,8 @@
+key: Row_xyfp6xkn
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_start
+  padding:
+    bottomValue:
+      inputValue: 10

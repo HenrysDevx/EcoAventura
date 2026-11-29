@@ -1,0 +1,6 @@
+rootAction:
+  key: vrnsjw9x
+  action:
+    key: qtaa2n65
+trigger:
+  triggerType: ON_INIT_STATE

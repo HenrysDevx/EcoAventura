@@ -1,0 +1,17 @@
+key: Container_60h16t7d
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        percentOfScreenSizeValue:
+          inputValue: 50
+      height:
+        pixelsValue:
+          inputValue: 150
+    boxDecoration:
+      colorValue:
+        inputValue:
+          themeColor: SECONDARY_BACKGROUND
+    animationDurationValue:
+      inputValue: 100

@@ -1,0 +1,14 @@
+key: Row_ic4oi923
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_center
+  padding:
+    leftValue:
+      inputValue: 12
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 12
+    bottomValue:
+      inputValue: 12

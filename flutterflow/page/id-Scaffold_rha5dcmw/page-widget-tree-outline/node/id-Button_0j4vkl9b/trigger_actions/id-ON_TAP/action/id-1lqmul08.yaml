@@ -1,0 +1,25 @@
+localStateUpdate:
+  updates:
+    - fieldIdentifier:
+        key: y1rof
+      setValue:
+        inputValue:
+          serializedValue: "0"
+    - fieldIdentifier:
+        key: wb5hb
+      setValue:
+        inputValue:
+          serializedValue: "0"
+    - fieldIdentifier:
+        key: fs500
+      setValue:
+        inputValue: {}
+    - fieldIdentifier:
+        key: t24lt
+      clearValue: {}
+    - fieldIdentifier:
+        key: ryu0d
+      setValue: {}
+  updateType: WIDGET
+  stateVariableType: WIDGET_CLASS_STATE
+key: 1lqmul08

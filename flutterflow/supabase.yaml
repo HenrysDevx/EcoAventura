@@ -1,0 +1,252 @@
+projectConfig:
+  enabled: true
+  supabaseUrl:
+    inputValue:
+      serializedValue: https://oufyicchjbxcfildvrvu.supabase.co
+  anonKey:
+    inputValue:
+      serializedValue: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im91ZnlpY2NoamJ4Y2ZpbGR2cnZ1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDYyNzk2NjAsImV4cCI6MjA2MTg1NTY2MH0.gXeqKSwQH7ntlqCTL5gMX5-IDjUR9Gw5foPNE2Kx-Bs
+databaseConfig:
+  tables:
+    - identifier:
+        name: quiz_questoes
+      fields:
+        - identifier:
+            name: id
+          type:
+            dataType:
+              scalarType: Integer
+          isPrimaryKey: true
+          hasDefault: false
+          isRequired: true
+          description: "Note:\nThis is a Primary Key.<pk\/>"
+          postgresType: bigint
+        - identifier:
+            name: categoria_id
+          type:
+            dataType:
+              scalarType: Integer
+          hasDefault: false
+          isRequired: false
+          description: "Note:\nThis is a Foreign Key to `quiz_categoria.id`.<fk table='quiz_categoria' column='id'\/>"
+          postgresType: bigint
+          foreignKey: quiz_categoria.id
+        - identifier:
+            name: questao
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_1
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_2
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_3
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_4
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_correta
+          type:
+            dataType:
+              scalarType: Integer
+          hasDefault: false
+          isRequired: false
+          postgresType: integer
+      isView: false
+    - identifier:
+        name: quiz_organizado
+      fields:
+        - identifier:
+            name: id
+          type:
+            dataType:
+              scalarType: Integer
+          isPrimaryKey: true
+          hasDefault: false
+          isRequired: false
+          description: "Note:\nThis is a Primary Key.<pk\/>"
+          postgresType: bigint
+        - identifier:
+            name: categoria_id
+          type:
+            dataType:
+              scalarType: Integer
+          hasDefault: false
+          isRequired: false
+          description: "Note:\nThis is a Foreign Key to `quiz_categoria.id`.<fk table='quiz_categoria' column='id'\/>"
+          postgresType: bigint
+          foreignKey: quiz_categoria.id
+        - identifier:
+            name: questao
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_1
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_2
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_3
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_4
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+        - identifier:
+            name: opcao_correta
+          type:
+            dataType:
+              scalarType: Integer
+          hasDefault: false
+          isRequired: false
+          postgresType: integer
+        - identifier:
+            name: questao_ordenada
+          type:
+            dataType:
+              scalarType: Integer
+          hasDefault: false
+          isRequired: false
+          postgresType: bigint
+      isView: true
+    - identifier:
+        name: quiz_categoria
+      fields:
+        - identifier:
+            name: id
+          type:
+            dataType:
+              scalarType: Integer
+          isPrimaryKey: true
+          hasDefault: false
+          isRequired: true
+          description: "Note:\nThis is a Primary Key.<pk\/>"
+          postgresType: bigint
+        - identifier:
+            name: nome
+          type:
+            allowedDestinationTypes:
+              - String
+              - ImagePath
+              - VideoPath
+              - AudioPath
+              - MediaPath
+            dataType:
+              scalarType: String
+          hasDefault: false
+          isRequired: false
+          postgresType: text
+      isView: false
+appleAuthConfig:
+  enabled: true

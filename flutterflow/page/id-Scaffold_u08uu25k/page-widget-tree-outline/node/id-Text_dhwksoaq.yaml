@@ -1,0 +1,14 @@
+key: Text_dhwksoaq
+type: Text
+props:
+  text:
+    themeStyle: LABEL_SMALL
+    translationIdentifier:
+      key: h8o4ei4m
+    selectable: false
+    textValue:
+      inputValue: nível 4
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_TEXT
+  padding: {}

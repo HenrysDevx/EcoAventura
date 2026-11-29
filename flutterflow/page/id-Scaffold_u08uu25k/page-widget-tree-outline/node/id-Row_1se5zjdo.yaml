@@ -1,0 +1,8 @@
+key: Row_1se5zjdo
+type: Row
+props:
+  row:
+    listSpacing:
+      spacingValue:
+        inputValue: 8
+  padding: {}

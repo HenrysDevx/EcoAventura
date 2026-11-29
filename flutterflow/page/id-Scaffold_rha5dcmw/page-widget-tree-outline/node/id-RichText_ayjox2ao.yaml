@@ -1,0 +1,20 @@
+key: RichText_ayjox2ao
+type: RichText
+props:
+  padding:
+    type: FF_PADDING_ONLY
+  expanded:
+    expandedType: EXPANDED
+  responsiveVisibility: {}
+  richText:
+    textStyle:
+      themeStyle: TITLE_SMALL
+      fontSizeValue:
+        inputValue: 14
+      textAlignValue:
+        inputValue: ALIGN_CENTER
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+valueKey: {}

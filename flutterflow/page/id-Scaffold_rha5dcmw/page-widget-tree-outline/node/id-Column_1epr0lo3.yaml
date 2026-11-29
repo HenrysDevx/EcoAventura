@@ -1,0 +1,18 @@
+key: Column_1epr0lo3
+type: Column
+props:
+  column:
+    mainAxisAlignment: main_axis_start
+    primary: true
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: 0
+  responsiveVisibility:
+    phoneHidden: false
+    tabletHidden: false

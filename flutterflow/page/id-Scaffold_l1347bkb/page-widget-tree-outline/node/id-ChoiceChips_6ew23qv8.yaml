@@ -1,0 +1,102 @@
+key: ChoiceChips_6ew23qv8
+type: ChoiceChips
+props:
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 0
+  choiceChips:
+    options:
+      - label:
+          translationIdentifier:
+            key: bkv04cmb
+          textValue:
+            inputValue: DIÁRIO
+      - label:
+          translationIdentifier:
+            key: 9p42v4ip
+          textValue:
+            inputValue: MENSAL
+    selectedChipStyle:
+      textStyle:
+        themeStyle: LABEL_MEDIUM
+        colorValue:
+          inputValue:
+            value: "4294967295"
+        fontWeightValue:
+          inputValue: w700
+      labelPadding:
+        type: FF_PADDING_ONLY
+        leftValue:
+          inputValue: 16
+        topValue:
+          inputValue: 8
+        rightValue:
+          inputValue: 16
+        bottomValue:
+          inputValue: 8
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 30
+      backgroundColorValue:
+        inputValue:
+          value: "4279926092"
+      iconColorValue:
+        inputValue:
+          value: "4294967295"
+      iconSizeValue:
+        inputValue: 18
+      elevationValue:
+        inputValue: 2
+    unselectedChipStyle:
+      textStyle:
+        themeStyle: LABEL_MEDIUM
+        colorValue:
+          inputValue:
+            value: "4285887861"
+        fontWeightValue:
+          inputValue: w500
+      labelPadding:
+        type: FF_PADDING_ONLY
+        leftValue:
+          inputValue: 16
+        topValue:
+          inputValue: 8
+        rightValue:
+          inputValue: 16
+        bottomValue:
+          inputValue: 8
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 30
+      backgroundColorValue:
+        inputValue:
+          value: "4292927712"
+      iconColorValue:
+        inputValue:
+          value: "4285887861"
+      iconSizeValue:
+        inputValue: 18
+      elevationValue:
+        inputValue: 0
+    initialOption:
+      translationIdentifier:
+        key: gri3sfwi
+      textValue:
+        inputValue: DIÁRIO
+    childAlignment: wrap_start
+    chipSpacingValue:
+      inputValue: 12
+    rowSpacingValue:
+      inputValue: 12
+    requireSelectionValue:
+      inputValue: true
+    wrappedValue:
+      inputValue: true
+  opacity:
+    opacityValue:
+      inputValue: 1

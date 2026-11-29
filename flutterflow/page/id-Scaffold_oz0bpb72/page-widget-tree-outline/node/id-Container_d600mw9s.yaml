@@ -1,0 +1,31 @@
+key: Container_d600mw9s
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 230
+          mostRecentInputValue: 230
+      height:
+        pixelsValue:
+          inputValue: 40
+          mostRecentInputValue: 40
+    boxDecoration:
+      boxShadow: {}
+      image:
+        type: FF_IMAGE_TYPE_NETWORK
+      colorValue:
+        inputValue:
+          themeColor: SECONDARY_BACKGROUND
+        mostRecentInputValue:
+          themeColor: SECONDARY_BACKGROUND
+    maxDimensions: {}
+    animationDurationValue:
+      inputValue: 100
+      mostRecentInputValue: 100
+  responsiveVisibility:
+    phoneHidden: true
+    tabletHidden: true
+name: spacer
+parameterValues: {}

@@ -1,0 +1,14 @@
+key: Row_6njp92u9
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_space_between
+  padding:
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 12

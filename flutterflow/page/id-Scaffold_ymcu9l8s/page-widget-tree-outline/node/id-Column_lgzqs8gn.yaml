@@ -1,0 +1,25 @@
+key: Column_lgzqs8gn
+type: Column
+props:
+  column:
+    crossAxisAlignment: cross_axis_start
+    scrollable: false
+    primary: true
+    listSpacing:
+      spacingValue:
+        inputValue: 8
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 8
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 24
+  opacity:
+    opacityValue:
+      inputValue: 1

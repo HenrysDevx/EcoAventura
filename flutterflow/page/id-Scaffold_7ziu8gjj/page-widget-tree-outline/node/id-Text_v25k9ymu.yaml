@@ -1,0 +1,17 @@
+key: Text_v25k9ymu
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: z10q4zuw
+    selectable: false
+    textValue:
+      inputValue: "Pontuação Total:"
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

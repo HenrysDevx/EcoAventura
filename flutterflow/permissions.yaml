@@ -1,0 +1,9 @@
+permissionMessages:
+  - permissionType: CAMERA
+    message:
+      translationIdentifier:
+        key: m120iukn
+  - permissionType: PHOTO_LIBRARY
+    message:
+      translationIdentifier:
+        key: ahlk81fd

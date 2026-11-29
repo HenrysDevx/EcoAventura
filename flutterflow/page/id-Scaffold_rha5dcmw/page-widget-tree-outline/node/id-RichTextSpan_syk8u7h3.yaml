@@ -1,0 +1,25 @@
+key: RichTextSpan_syk8u7h3
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      translationIdentifier:
+        key: y2rrat8p
+      textValue:
+        variable:
+          source: LOCAL_STATE
+          defaultValue:
+            serializedValue: "0"
+          baseVariable:
+            localState:
+              fieldIdentifier:
+                name: score
+                key: wb5hb
+              stateVariableType: WIDGET_CLASS_STATE
+          nodeKeyRef:
+            key: Scaffold_rha5dcmw
+      fontSizeValue:
+        inputValue: 14
+      colorValue:
+        inputValue:
+          value: "4278190080"

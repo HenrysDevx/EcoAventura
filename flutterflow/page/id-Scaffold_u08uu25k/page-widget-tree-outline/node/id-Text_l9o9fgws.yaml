@@ -1,0 +1,13 @@
+key: Text_l9o9fgws
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: ti6kadgk
+    selectable: false
+    textValue:
+      inputValue: Zona Centro
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT

@@ -1,0 +1,32 @@
+key: Text_1fulzyvv
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: h7wykpgo
+    selectable: false
+    textValue:
+      inputValue: Estamos preparando algo incrível!
+    fontSizeValue:
+      inputValue: 24
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT
+    fontWeightValue:
+      inputValue: w700
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 32
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 16
+  opacity:
+    opacityValue:
+      inputValue: 1

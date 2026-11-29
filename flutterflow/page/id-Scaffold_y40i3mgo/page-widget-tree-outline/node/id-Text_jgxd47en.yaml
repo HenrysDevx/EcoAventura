@@ -1,0 +1,15 @@
+key: Text_jgxd47en
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: geld5iec
+    selectable: false
+    textValue:
+      inputValue: "   Tire suas duvidas sobre\n Concientização Ambiental"
+    fontSizeValue:
+      inputValue: 18
+    colorValue:
+      inputValue:
+        value: "4294967295"

@@ -1,0 +1,38 @@
+key: RichTextSpan_wphznkx0
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: g3echzy1
+      textValue:
+        variable:
+          source: FUNCTION_CALL
+          operations:
+            - numberFormat: {}
+          functionCall:
+            values:
+              - variable:
+                  source: LOCAL_STATE
+                  baseVariable:
+                    localState:
+                      fieldIdentifier:
+                        name: indicedeperguntaatual
+                        key: y1rof
+                      stateVariableType: WIDGET_CLASS_STATE
+                  nodeKeyRef:
+                    key: Scaffold_rha5dcmw
+            codeExpression:
+              arguments:
+                - identifier:
+                    name: index
+                  dataType:
+                    scalarType: Integer
+                    nonNullable: true
+              returnParameter:
+                dataType:
+                  scalarType: Integer
+                  nonNullable: true
+              expression: " index+1"
+              valid: true

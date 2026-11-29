@@ -1,0 +1,9 @@
+auth:
+  type: LOGIN
+  provider: EMAIL
+  emailFieldKeyRef:
+    key: TextField_bk73otre
+  passwordFieldKeyRef:
+    key: TextField_paogxgme
+  disableAutoNavigate: false
+key: xjei1e2s

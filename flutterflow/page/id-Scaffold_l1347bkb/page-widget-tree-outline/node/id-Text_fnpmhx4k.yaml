@@ -1,0 +1,12 @@
+key: Text_fnpmhx4k
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: e0f02ub6
+    selectable: false
+    textValue:
+      inputValue: Plantio de Árvore
+  expanded:
+    expandedType: EXPANDED

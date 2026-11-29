@@ -1,0 +1,25 @@
+key: Text_tcigsbzw
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: fqoeno2m
+    selectable: false
+    textValue:
+      inputValue: Divirta-se enquanto aprende sobre sustentabilidade e preservação ambiental.
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 8
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

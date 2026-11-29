@@ -1,0 +1,15 @@
+key: RichTextSpan_qpykwusg
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: lseah3bm
+      textValue:
+        inputValue: " de "
+      fontSizeValue:
+        inputValue: 14
+      colorValue:
+        inputValue:
+          value: "4278190080"

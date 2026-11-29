@@ -1,0 +1,11 @@
+node:
+  key: Scaffold_g2n80bgt
+  body:
+    key: Column_5o3ea800
+    children:
+      - key: Container_faesv8bm
+        children:
+          - key: Icon_vm66yci4
+      - key: Text_1fulzyvv
+      - key: Text_614fp7o4
+      - key: Button_hdvnkb6l

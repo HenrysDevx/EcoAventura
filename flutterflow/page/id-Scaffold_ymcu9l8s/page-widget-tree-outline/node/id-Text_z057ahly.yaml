@@ -1,0 +1,19 @@
+key: Text_z057ahly
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: p6dxar7y
+    selectable: false
+    textValue:
+      inputValue: "Jogue minijogos,quiz sobre reciclagem, biodiversidade e água."
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  expanded:
+    expandedType: EXPANDED
+  opacity:
+    opacityValue:
+      inputValue: 1

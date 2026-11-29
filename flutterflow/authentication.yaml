@@ -1,0 +1,17 @@
+active: true
+firebase:
+  createUserDocument:
+    collectionIdentifier:
+      name: collection_users
+      key: 0zzgkcdc
+    write: {}
+firebaseConfigFileInfos:
+  - androidPath: users/dvtruT2aROOqulJE8lNmqtiHO3d2/projects/eco-aventura1-sk7xce/configs/7ntwckaqfde9/google-services.json
+    iosPath: users/dvtruT2aROOqulJE8lNmqtiHO3d2/projects/eco-aventura1-sk7xce/configs/ojr4tplvlavt/GoogleService-Info.plist
+    webConfig: "\/\/ Copy and paste this into your JavaScript code to initialize the Firebase SDK.\n\/\/ You will also need to load the Firebase SDK.\n\/\/ See https:\/\/firebase.google.com\/docs\/web\/setup for more details.\n\nfirebase.initializeApp({\n  \"projectId\": \"eco-aventura1-sk7xce\",\n  \"appId\": \"1:570914975086:web:5e7493c72954f773c7e57f\",\n  \"databaseURL\": \"https:\/\/eco-aventura1-sk7xce-default-rtdb.firebaseio.com\",\n  \"storageBucket\": \"eco-aventura1-sk7xce.firebasestorage.app\",\n  \"apiKey\": \"AIzaSyD16BNKVGIWcEyVf0Oaf9oVqOpx98pNjlo\",\n  \"authDomain\": \"eco-aventura1-sk7xce.firebaseapp.com\",\n  \"messagingSenderId\": \"570914975086\"\n});\n"
+    androidPackageNames:
+      - com.mycompany.ecoaventura1
+    iosBundleId: com.mycompany.ecoaventura1
+    environment:
+      name: Production
+      key: PROD

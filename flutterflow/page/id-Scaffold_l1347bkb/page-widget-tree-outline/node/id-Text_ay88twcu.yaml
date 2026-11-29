@@ -1,0 +1,14 @@
+key: Text_ay88twcu
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: v4j2o1ue
+    selectable: false
+    textValue:
+      inputValue: " Ana Oliveira"
+    fontWeightValue:
+      inputValue: w600
+  expanded:
+    expandedType: EXPANDED

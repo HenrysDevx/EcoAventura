@@ -1,0 +1,19 @@
+key: Text_mraicbex
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: 3dso6cd5
+    selectable: false
+    textValue:
+      inputValue: "Nível atual: "
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

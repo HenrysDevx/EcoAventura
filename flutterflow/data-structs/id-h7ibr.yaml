@@ -1,0 +1,24 @@
+identifier:
+  name: Quiz_Questoes
+  key: h7ibr
+fields:
+  - identifier:
+      name: questao_texto
+      key: dxwop
+    dataType:
+      scalarType: String
+    description: ""
+  - identifier:
+      name: opcoes
+      key: w8he2
+    dataType:
+      listType:
+        scalarType: String
+    description: ""
+  - identifier:
+      name: correta_pergunta
+      key: 70j1w
+    dataType:
+      scalarType: Integer
+    description: ""
+description: ""

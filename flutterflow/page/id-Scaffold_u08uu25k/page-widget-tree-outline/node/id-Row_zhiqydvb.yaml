@@ -1,0 +1,14 @@
+key: Row_zhiqydvb
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_space_between
+  padding:
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 16

@@ -1,0 +1,10 @@
+key: Text_1bl7da3o
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: 27oeijgp
+    selectable: false
+    textValue:
+      inputValue: 🧭

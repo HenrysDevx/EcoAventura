@@ -1,0 +1,60 @@
+key: ListTile_tbgujx4b
+type: ListTile
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  listTile:
+    title:
+      themeStyle: TITLE_MEDIUM
+      translationIdentifier:
+        key: g2hbb4w9
+      textValue:
+        inputValue: Quiz Ecológico 🎓
+    subtitle:
+      themeStyle: BODY_SMALL
+      translationIdentifier:
+        key: wt1tl7j7
+      textValue:
+        inputValue: Teste seu conhecimento sobre meio ambiente!
+    contentPadding:
+      type: FF_PADDING_ONLY
+      leftValue:
+        inputValue: 16
+      topValue:
+        inputValue: 8
+      rightValue:
+        inputValue: 16
+      bottomValue:
+        inputValue: 8
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_BACKGROUND
+    leadingValue:
+      inputValue:
+        sizeValue:
+          inputValue: 40
+        colorValue:
+          inputValue:
+            value: "4281236786"
+        iconDataValue:
+          inputValue:
+            codePoint: 63460
+            family: MaterialIcons
+            name: help_outline_rounded
+    trailingValue:
+      inputValue:
+        sizeValue:
+          inputValue: 24
+        colorValue:
+          inputValue:
+            themeColor: SECONDARY_TEXT
+        iconDataValue:
+          inputValue:
+            codePoint: 63035
+            family: MaterialIcons
+            name: chevron_right_rounded
+  opacity:
+    opacityValue:
+      inputValue: 1

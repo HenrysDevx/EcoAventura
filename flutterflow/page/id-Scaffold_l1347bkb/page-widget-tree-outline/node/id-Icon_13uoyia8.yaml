@@ -1,0 +1,15 @@
+key: Icon_13uoyia8
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 16
+    colorValue:
+      inputValue:
+        value: "4278228616"
+    iconDataValue:
+      inputValue:
+        codePoint: 57879
+        family: MaterialIcons
+        matchTextDirection: false
+        name: eco

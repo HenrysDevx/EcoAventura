@@ -1,0 +1,12 @@
+key: RichTextSpan_gljst5ge
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: 7gglw3l9
+      textValue:
+        inputValue: " de "
+      fontSizeValue:
+        inputValue: 14

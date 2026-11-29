@@ -1,0 +1,12 @@
+key: Divider_lgqu341x
+type: Divider
+props:
+  divider:
+    lineStyle: SOLID
+    heightValue:
+      inputValue: 1
+    thicknessValue:
+      inputValue: 1
+    colorValue:
+      inputValue:
+        value: "4293848814"

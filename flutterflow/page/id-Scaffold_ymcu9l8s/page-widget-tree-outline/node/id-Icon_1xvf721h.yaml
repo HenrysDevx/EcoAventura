@@ -1,0 +1,21 @@
+key: Icon_1xvf721h
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 24
+    colorValue:
+      inputValue:
+        value: "4281236786"
+    iconDataValue:
+      inputValue:
+        codePoint: 58123
+        family: MaterialIcons
+        name: help_outline
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

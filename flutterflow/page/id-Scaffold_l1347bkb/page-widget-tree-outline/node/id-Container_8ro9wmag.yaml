@@ -1,0 +1,19 @@
+key: Container_8ro9wmag
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 80
+      height:
+        pixelsValue:
+          inputValue: 24
+    boxDecoration:
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 12
+      colorValue:
+        inputValue:
+          value: "4292932337"

@@ -1,0 +1,8 @@
+key: Row_6qvvikc4
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_center
+  padding:
+    topValue:
+      inputValue: 2

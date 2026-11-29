@@ -1,0 +1,19 @@
+key: Text_p87k7r9w
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: tl1puv3k
+    selectable: false
+    textValue:
+      inputValue: Minijogos
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

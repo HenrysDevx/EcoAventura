@@ -1,0 +1,74 @@
+rootAction:
+  key: ij5ojeos
+  conditionActions:
+    trueActions:
+      - condition:
+          variable:
+            source: LOCAL_STATE
+            baseVariable:
+              localState:
+                fieldIdentifier:
+                  name: isAnswered
+                  key: ryu0d
+                stateVariableType: WIDGET_CLASS_STATE
+            operations:
+              - negate: {}
+            nodeKeyRef:
+              key: Scaffold_rha5dcmw
+        trueAction:
+          key: cjsevgo2
+          action:
+            key: 3sildjnb
+          followUpAction:
+            key: w1rlwhz2
+            conditionActions:
+              trueActions:
+                - condition:
+                    variable:
+                      source: FUNCTION_CALL
+                      functionCall:
+                        values:
+                          - variable:
+                              source: GENERATOR_VARIABLE
+                              baseVariable:
+                                generatorVariable: {}
+                              operations:
+                                - indexInList: {}
+                              nodeKeyRef:
+                                key: ListView_3nrn2pks
+                          - variable:
+                              source: LOCAL_STATE
+                              baseVariable:
+                                localState:
+                                  fieldIdentifier:
+                                    name: quizQuestoes
+                                    key: w7alczik
+                                  stateVariableType: APP_STATE
+                              operations:
+                                - listItemAtIndex:
+                                    type: SPECIFIED
+                                    index:
+                                      variable:
+                                        source: LOCAL_STATE
+                                        baseVariable:
+                                          localState:
+                                            fieldIdentifier:
+                                              name: indicedeperguntaatual
+                                              key: y1rof
+                                            stateVariableType: WIDGET_CLASS_STATE
+                                        nodeKeyRef:
+                                          key: Scaffold_rha5dcmw
+                                - accessDataStructField:
+                                    fieldIdentifier:
+                                      name: correta_pergunta
+                                      key: 70j1w
+                        condition:
+                          relation: EQUAL_TO
+                  trueAction:
+                    key: e75ui9sa
+                    action:
+                      key: t6qqiabv
+              hasMultiConditions: false
+    hasMultiConditions: false
+trigger:
+  triggerType: ON_TAP

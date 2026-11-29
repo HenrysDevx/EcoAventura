@@ -1,0 +1,22 @@
+key: RichText_iywuuugm
+type: RichText
+props:
+  alignment:
+    xValue:
+      inputValue: -1
+    yValue:
+      inputValue: -1
+  responsiveVisibility: {}
+  richText:
+    textStyle:
+      themeStyle: BODY_MEDIUM
+      fontSizeValue:
+        inputValue: 13
+      colorValue:
+        inputValue:
+          value: "4279243023"
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+valueKey: {}

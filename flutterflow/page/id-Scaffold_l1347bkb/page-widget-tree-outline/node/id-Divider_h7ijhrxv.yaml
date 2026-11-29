@@ -1,0 +1,22 @@
+key: Divider_h7ijhrxv
+type: Divider
+props:
+  padding:
+    type: FF_PADDING_ALL
+    leftValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+    allValue:
+      inputValue: 0
+  divider:
+    heightValue:
+      inputValue: 1
+    thicknessValue:
+      inputValue: 1
+    colorValue:
+      inputValue:
+        value: "4293848814"
+  opacity:
+    opacityValue:
+      inputValue: 1

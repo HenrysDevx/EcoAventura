@@ -1,0 +1,11 @@
+key: Container_me3yzq79
+type: Container
+props:
+  container: {}
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 16
+  opacity:
+    opacityValue:
+      inputValue: 1

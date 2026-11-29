@@ -1,0 +1,30 @@
+key: Button_4yck2h2c
+type: Button
+props:
+  button:
+    text:
+      themeStyle: LABEL_MEDIUM
+      translationIdentifier:
+        key: mfl1mr7u
+      selectable: true
+      textValue:
+        inputValue: Ver detalhes
+      colorValue:
+        inputValue:
+          themeColor: INFO
+    innerPadding:
+      type: FF_PADDING_ALL
+      allValue:
+        inputValue: 8
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 120
+      height:
+        pixelsValue:
+          inputValue: 40
+    elevationValue:
+      inputValue: 0
+    fillColorValue:
+      inputValue:
+        value: "4281236786"

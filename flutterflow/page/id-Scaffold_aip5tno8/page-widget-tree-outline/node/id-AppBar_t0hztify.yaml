@@ -1,0 +1,20 @@
+key: AppBar_t0hztify
+type: AppBar
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  appBar:
+    defaultBackButtonValue:
+      inputValue: false
+    backgroundColorValue:
+      inputValue:
+        themeColor: SECONDARY_BACKGROUND
+    elevationValue:
+      inputValue: 0
+    centerTitleValue:
+      inputValue: true
+  opacity:
+    opacityValue:
+      inputValue: 1

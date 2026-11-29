@@ -1,0 +1,19 @@
+key: Text_hm9bn34p
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: 02lf1jf6
+    selectable: false
+    textValue:
+      inputValue: "Nome do usuário: "
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

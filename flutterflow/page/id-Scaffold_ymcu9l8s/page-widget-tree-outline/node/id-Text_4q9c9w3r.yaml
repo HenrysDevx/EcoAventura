@@ -1,0 +1,19 @@
+key: Text_4q9c9w3r
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: fret668p
+    selectable: false
+    textValue:
+      inputValue: Complete missões diárias e sazonais.
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  expanded:
+    expandedType: EXPANDED
+  opacity:
+    opacityValue:
+      inputValue: 1

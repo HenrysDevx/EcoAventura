@@ -1,0 +1,24 @@
+key: Text_rrh75ncw
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: luzgvjlu
+    selectable: false
+    textValue:
+      inputValue: Editar Perfil
+    fontSizeValue:
+      inputValue: 22
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,16 @@
+key: Text_t1ovffv7
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: prjb9jk0
+    selectable: false
+    textValue:
+      variable:
+        source: GENERATOR_VARIABLE
+        baseVariable:
+          generatorVariable: {}
+        nodeKeyRef:
+          key: ListView_3nrn2pks
+      mostRecentInputValue: "A) Deixar a torneira aberta enquanto escovamos\n os dentes."

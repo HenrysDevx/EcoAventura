@@ -1,0 +1,10 @@
+navigate:
+  allowBack: true
+  passedParameters:
+    widgetClassNodeKeyRef:
+      key: Scaffold_407o3vmr
+  isNavigateBack: false
+  navigateToRootPageOnFailure: true
+  pageNodeKeyRef:
+    key: Scaffold_407o3vmr
+key: jxx1gdau

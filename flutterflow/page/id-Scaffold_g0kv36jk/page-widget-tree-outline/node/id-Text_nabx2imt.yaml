@@ -1,0 +1,28 @@
+key: Text_nabx2imt
+type: Text
+props:
+  text:
+    fontFamily: Inter Tight
+    themeStyle: BODY_LARGE
+    autoSize: false
+    isCustomFont: false
+    translationIdentifier:
+      key: 2feq4hty
+    underline: false
+    selectable: false
+    textValue:
+      inputValue: Como você se chama?
+    colorValue:
+      inputValue:
+        value: "4278190080"
+    italicValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1
+featurePresence:
+  hasTextShadows: true

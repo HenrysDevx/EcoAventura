@@ -1,0 +1,12 @@
+key: Text_aus376zi
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: kbu9c2o1
+    selectable: false
+    textValue:
+      inputValue: 72 pts
+    fontWeightValue:
+      inputValue: w600

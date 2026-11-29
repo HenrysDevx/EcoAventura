@@ -1,0 +1,60 @@
+key: ListTile_4ej4ah0x
+type: ListTile
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  listTile:
+    title:
+      themeStyle: TITLE_MEDIUM
+      translationIdentifier:
+        key: yvf4x5wx
+      textValue:
+        inputValue: Memória Ambiental 🧠
+    subtitle:
+      themeStyle: BODY_SMALL
+      translationIdentifier:
+        key: lko6j583
+      textValue:
+        inputValue: Encontre pares de animais e ecossistemas!
+    contentPadding:
+      type: FF_PADDING_ONLY
+      leftValue:
+        inputValue: 16
+      topValue:
+        inputValue: 8
+      rightValue:
+        inputValue: 16
+      bottomValue:
+        inputValue: 8
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_BACKGROUND
+    leadingValue:
+      inputValue:
+        sizeValue:
+          inputValue: 40
+        colorValue:
+          inputValue:
+            value: "4281236786"
+        iconDataValue:
+          inputValue:
+            codePoint: 63428
+            family: MaterialIcons
+            name: grid_view_rounded
+    trailingValue:
+      inputValue:
+        sizeValue:
+          inputValue: 24
+        colorValue:
+          inputValue:
+            themeColor: SECONDARY_TEXT
+        iconDataValue:
+          inputValue:
+            codePoint: 63035
+            family: MaterialIcons
+            name: chevron_right_rounded
+  opacity:
+    opacityValue:
+      inputValue: 1

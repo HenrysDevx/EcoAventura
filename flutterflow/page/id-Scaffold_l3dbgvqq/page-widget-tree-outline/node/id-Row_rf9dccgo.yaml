@@ -1,0 +1,12 @@
+key: Row_rf9dccgo
+type: Row
+props:
+  row:
+    crossAxisAlignment: cross_axis_center
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,13 @@
+key: Text_trqw4wko
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: p2qk00ia
+    selectable: false
+    textValue:
+      inputValue: Missões Concluídas Hoje
+    fontWeightValue:
+      inputValue: w600
+  padding: {}

@@ -1,0 +1,60 @@
+key: ListTile_0pdli7pi
+type: ListTile
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  listTile:
+    title:
+      themeStyle: TITLE_MEDIUM
+      translationIdentifier:
+        key: qivjw5y0
+      textValue:
+        inputValue: Desafio da Reciclagem ♻️
+    subtitle:
+      themeStyle: BODY_SMALL
+      translationIdentifier:
+        key: iyq6s3i6
+      textValue:
+        inputValue: Separe os resíduos corretamente!
+    contentPadding:
+      type: FF_PADDING_ONLY
+      leftValue:
+        inputValue: 16
+      topValue:
+        inputValue: 8
+      rightValue:
+        inputValue: 16
+      bottomValue:
+        inputValue: 8
+    colorValue:
+      inputValue:
+        themeColor: SECONDARY_BACKGROUND
+    leadingValue:
+      inputValue:
+        sizeValue:
+          inputValue: 40
+        colorValue:
+          inputValue:
+            value: "4281236786"
+        iconDataValue:
+          inputValue:
+            codePoint: 63126
+            family: MaterialIcons
+            name: delete_outline_rounded
+    trailingValue:
+      inputValue:
+        sizeValue:
+          inputValue: 24
+        colorValue:
+          inputValue:
+            themeColor: SECONDARY_TEXT
+        iconDataValue:
+          inputValue:
+            codePoint: 63035
+            family: MaterialIcons
+            name: chevron_right_rounded
+  opacity:
+    opacityValue:
+      inputValue: 1

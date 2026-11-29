@@ -1,0 +1,23 @@
+key: Row_fs2vj5tp
+type: Row
+props:
+  row: {}
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 10
+  visibility:
+    visibleValue:
+      variable:
+        source: LOCAL_STATE
+        baseVariable:
+          localState:
+            fieldIdentifier:
+              name: isQuizOver
+              key: fs500
+            stateVariableType: WIDGET_CLASS_STATE
+        operations:
+          - negate: {}
+        nodeKeyRef:
+          key: Scaffold_rha5dcmw
+      mostRecentInputValue: true

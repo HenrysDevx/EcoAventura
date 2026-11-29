@@ -1,0 +1,13 @@
+key: AppBar_t2xgm1zf
+type: AppBar
+props:
+  appBar:
+    defaultBackButtonValue:
+      inputValue: true
+    backgroundColorValue:
+      inputValue:
+        value: "4279333642"
+    elevationValue:
+      inputValue: 0
+    centerTitleValue:
+      inputValue: true

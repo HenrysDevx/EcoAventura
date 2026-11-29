@@ -1,0 +1,19 @@
+key: Text_78zdzizj
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: k82zb1id
+    selectable: false
+    textValue:
+      inputValue: Bronze
+    fontSizeValue:
+      inputValue: 16
+  alignment:
+    xValue:
+      inputValue: -1
+    yValue:
+      inputValue: -1
+  expanded:
+    expandedType: FLEXIBLE

@@ -1,0 +1,14 @@
+key: Text_mbybg9jt
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: tz9ap8zb
+    selectable: false
+    textValue:
+      inputValue: Bem Vindo de Volta
+    textAlignValue:
+      inputValue: ALIGN_START
+  responsiveVisibility: {}
+parameterValues: {}

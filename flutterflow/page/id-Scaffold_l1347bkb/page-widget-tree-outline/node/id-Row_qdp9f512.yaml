@@ -1,0 +1,18 @@
+key: Row_qdp9f512
+type: Row
+props:
+  row:
+    mainAxisAlignment: main_axis_space_between
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 12
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 12
+  opacity:
+    opacityValue:
+      inputValue: 1

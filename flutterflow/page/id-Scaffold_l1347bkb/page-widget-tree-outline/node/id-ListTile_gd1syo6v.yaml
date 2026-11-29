@@ -1,0 +1,35 @@
+key: ListTile_gd1syo6v
+type: ListTile
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  listTile:
+    title:
+      themeStyle: BODY_LARGE
+      translationIdentifier:
+        key: 11cx01qg
+      textValue:
+        inputValue: Ana Oliveira
+    subtitle:
+      themeStyle: BODY_SMALL
+      translationIdentifier:
+        key: txbw4acb
+      textValue:
+        inputValue: Nível 13 - Defensor Ambiental
+    contentPadding:
+      type: FF_PADDING_ONLY
+      leftValue:
+        inputValue: 16
+      topValue:
+        inputValue: 8
+      rightValue:
+        inputValue: 16
+      bottomValue:
+        inputValue: 8
+    denseValue:
+      inputValue: false
+  opacity:
+    opacityValue:
+      inputValue: 1

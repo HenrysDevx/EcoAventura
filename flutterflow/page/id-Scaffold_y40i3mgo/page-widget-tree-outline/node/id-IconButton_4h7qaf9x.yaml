@@ -1,0 +1,21 @@
+key: IconButton_4h7qaf9x
+type: IconButton
+props:
+  iconButton:
+    borderRadiusValue:
+      inputValue: 8
+    showLoadingIndicatorValue:
+      inputValue: true
+    iconValue:
+      inputValue:
+        sizeValue:
+          inputValue: 35
+        colorValue:
+          inputValue:
+            value: "4278190080"
+        iconDataValue:
+          inputValue:
+            codePoint: 58737
+            family: MaterialIcons
+            matchTextDirection: true
+            name: send

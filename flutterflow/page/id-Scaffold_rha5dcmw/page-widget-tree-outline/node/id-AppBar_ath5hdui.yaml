@@ -1,0 +1,13 @@
+key: AppBar_ath5hdui
+type: AppBar
+props:
+  appBar:
+    defaultBackButtonValue:
+      inputValue: true
+    backgroundColorValue:
+      inputValue:
+        value: "4294967295"
+    elevationValue:
+      inputValue: 0
+    centerTitleValue:
+      inputValue: true

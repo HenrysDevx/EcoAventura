@@ -1,0 +1,21 @@
+key: Text_0symal5h
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: dvjsnfu6
+    selectable: false
+    textValue:
+      inputValue: Perfil do Usuário
+    fontSizeValue:
+      inputValue: 18
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

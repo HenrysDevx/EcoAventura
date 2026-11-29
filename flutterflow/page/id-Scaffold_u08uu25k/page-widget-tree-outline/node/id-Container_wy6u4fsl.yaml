@@ -1,0 +1,13 @@
+key: Container_wy6u4fsl
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: Infinity
+  padding:
+    leftValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16

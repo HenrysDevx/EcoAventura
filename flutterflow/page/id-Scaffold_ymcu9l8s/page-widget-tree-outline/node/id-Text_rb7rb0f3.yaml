@@ -1,0 +1,19 @@
+key: Text_rb7rb0f3
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: 9gt1b4ox
+    selectable: false
+    textValue:
+      inputValue: Ajude sua zona a melhorar o nível de saneamento.
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  expanded:
+    expandedType: EXPANDED
+  opacity:
+    opacityValue:
+      inputValue: 1

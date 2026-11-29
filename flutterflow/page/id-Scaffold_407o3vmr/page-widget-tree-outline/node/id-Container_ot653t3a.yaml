@@ -1,0 +1,24 @@
+key: Container_ot653t3a
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: Infinity
+      height:
+        pixelsValue:
+          inputValue: 1
+    boxDecoration:
+      colorValue:
+        inputValue:
+          value: "872415231"
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

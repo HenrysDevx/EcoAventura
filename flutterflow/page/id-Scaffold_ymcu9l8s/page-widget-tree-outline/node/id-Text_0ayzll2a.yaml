@@ -1,0 +1,23 @@
+key: Text_0ayzll2a
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: z2lr4745
+    selectable: false
+    textValue:
+      inputValue: •
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 4
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 4
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

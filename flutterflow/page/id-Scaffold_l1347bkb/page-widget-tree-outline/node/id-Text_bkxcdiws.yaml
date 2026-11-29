@@ -1,0 +1,12 @@
+key: Text_bkxcdiws
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: vnkuqvlp
+    selectable: false
+    textValue:
+      inputValue: Quiz Ambiental
+  expanded:
+    expandedType: EXPANDED

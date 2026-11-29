@@ -1,0 +1,27 @@
+key: Icon_c2lxx15c
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 20
+    colorValue:
+      inputValue:
+        value: "4294967295"
+    iconDataValue:
+      inputValue:
+        codePoint: 58513
+        family: MaterialIcons
+        name: person
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 8
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 8
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,30 @@
+rules:
+  collectionRules:
+    0zzgkcdc:
+      creat:
+        users: {}
+      read:
+        users: {}
+      update:
+        users: {}
+      delete:
+        noOne: {}
+      deleteWhenUserIsDeleted: true
+    48dh66fi:
+      creat:
+        authenticatedUsers: {}
+      read:
+        authenticatedUsers: {}
+      update:
+        authenticatedUsers: {}
+      delete:
+        everyone: {}
+      isExcluded: true
+validation:
+  lastValidatedCollectionHash:
+    collection_users: "219252143"
+    Perguntas: "414343974"
+    photos: "179488530"
+  mode: DISABLED
+storageRules:
+  excludeFromStorageRules: true

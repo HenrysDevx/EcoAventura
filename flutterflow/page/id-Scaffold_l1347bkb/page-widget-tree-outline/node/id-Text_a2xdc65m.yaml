@@ -1,0 +1,12 @@
+key: Text_a2xdc65m
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: w4j9cpu4
+    selectable: false
+    textValue:
+      inputValue: Coleta de Lixo
+  expanded:
+    expandedType: EXPANDED

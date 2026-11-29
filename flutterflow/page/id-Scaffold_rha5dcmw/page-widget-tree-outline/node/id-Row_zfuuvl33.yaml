@@ -1,0 +1,7 @@
+key: Row_zfuuvl33
+type: Row
+props:
+  row: {}
+  padding:
+    bottomValue:
+      inputValue: 20

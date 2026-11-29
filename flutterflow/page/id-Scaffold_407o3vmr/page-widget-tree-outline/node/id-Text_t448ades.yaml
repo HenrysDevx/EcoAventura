@@ -1,0 +1,22 @@
+key: Text_t448ades
+type: Text
+props:
+  text:
+    themeStyle: BODY_LARGE
+    translationIdentifier:
+      key: akjzs45x
+    selectable: false
+    textValue:
+      inputValue: "Explore a natureza, aprenda sobre ecologia e divirta-se em uma aventura sustentável!"
+    colorValue:
+      inputValue:
+        value: "4294967295"
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 8
+  opacity:
+    opacityValue:
+      inputValue: 1

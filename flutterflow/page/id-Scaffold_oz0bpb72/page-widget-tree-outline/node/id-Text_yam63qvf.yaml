@@ -1,0 +1,22 @@
+key: Text_yam63qvf
+type: Text
+props:
+  text:
+    themeStyle: DISPLAY_SMALL
+    translationIdentifier:
+      key: frtk5ewa
+    selectable: false
+    textValue:
+      inputValue: EcoAventura
+  padding:
+    type: FF_PADDING_ONLY
+    bottomValue:
+      inputValue: 72
+      mostRecentInputValue: 72
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+parameterValues: {}
+valueKey: {}

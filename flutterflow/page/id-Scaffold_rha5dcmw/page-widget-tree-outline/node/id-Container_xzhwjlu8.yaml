@@ -1,0 +1,128 @@
+key: Container_xzhwjlu8
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 100
+    boxDecoration:
+      boxShape: FF_BOX_SHAPE_RECTANGLE
+      colorValue:
+        inputValue:
+          themeColor: SECONDARY_BACKGROUND
+      borderColorValue:
+        variable:
+          source: FUNCTION_CALL
+          functionCall:
+            conditionalValue:
+              ifConditionalValues:
+                - condition:
+                    source: LOCAL_STATE
+                    baseVariable:
+                      localState:
+                        fieldIdentifier:
+                          name: isAnswered
+                          key: ryu0d
+                        stateVariableType: WIDGET_CLASS_STATE
+                    nodeKeyRef:
+                      key: Scaffold_rha5dcmw
+                  value:
+                    variable:
+                      source: FUNCTION_CALL
+                      functionCall:
+                        conditionalValue:
+                          ifConditionalValues:
+                            - condition:
+                                source: FUNCTION_CALL
+                                functionCall:
+                                  values:
+                                    - variable:
+                                        source: GENERATOR_VARIABLE
+                                        baseVariable:
+                                          generatorVariable: {}
+                                        operations:
+                                          - indexInList: {}
+                                        nodeKeyRef:
+                                          key: ListView_3nrn2pks
+                                    - variable:
+                                        source: LOCAL_STATE
+                                        baseVariable:
+                                          localState:
+                                            fieldIdentifier:
+                                              name: quizQuestoes
+                                              key: w7alczik
+                                            stateVariableType: APP_STATE
+                                        operations:
+                                          - listItemAtIndex:
+                                              type: SPECIFIED
+                                              index:
+                                                variable:
+                                                  source: LOCAL_STATE
+                                                  baseVariable:
+                                                    localState:
+                                                      fieldIdentifier:
+                                                        name: indicedeperguntaatual
+                                                        key: y1rof
+                                                      stateVariableType: WIDGET_CLASS_STATE
+                                                  nodeKeyRef:
+                                                    key: Scaffold_rha5dcmw
+                                          - accessDataStructField:
+                                              fieldIdentifier:
+                                                name: correta_pergunta
+                                                key: 70j1w
+                                  condition:
+                                    relation: EQUAL_TO
+                              value:
+                                inputValue:
+                                  color:
+                                    value: "4278253852"
+                            - condition:
+                                source: FUNCTION_CALL
+                                functionCall:
+                                  values:
+                                    - variable:
+                                        source: GENERATOR_VARIABLE
+                                        baseVariable:
+                                          generatorVariable: {}
+                                        operations:
+                                          - indexInList: {}
+                                        nodeKeyRef:
+                                          key: ListView_3nrn2pks
+                                    - variable:
+                                        source: LOCAL_STATE
+                                        baseVariable:
+                                          localState:
+                                            fieldIdentifier:
+                                              name: selectedOptions
+                                              key: t24lt
+                                            stateVariableType: WIDGET_CLASS_STATE
+                                        nodeKeyRef:
+                                          key: Scaffold_rha5dcmw
+                                  condition:
+                                    relation: EQUAL_TO
+                              value:
+                                inputValue:
+                                  color:
+                                    value: "4294901760"
+                          elseValue: {}
+                          returnParameter:
+                            dataType:
+                              scalarType: Color
+              elseValue:
+                inputValue:
+                  color:
+                    value: "4278190080"
+              returnParameter:
+                dataType:
+                  scalarType: Color
+      borderWidthValue:
+        inputValue: 1
+    animationDurationValue:
+      inputValue: 100
+  padding:
+    type: FF_PADDING_ALL
+    bottomValue:
+      inputValue: 8
+    allValue:
+      inputValue: 16

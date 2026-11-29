@@ -1,0 +1,10 @@
+key: Column_x7rm1r06
+type: Column
+props:
+  column:
+    scrollable: true
+    primary: true
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 10

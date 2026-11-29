@@ -1,0 +1,12 @@
+navigate:
+  allowBack: true
+  passedParameters:
+    widgetClassNodeKeyRef:
+      key: Scaffold_407o3vmr
+  isNavigateBack: false
+  transition:
+    transitionType: FADE_IN
+    durationMillis: 300
+  pageNodeKeyRef:
+    key: Scaffold_407o3vmr
+key: x9m8hzxv

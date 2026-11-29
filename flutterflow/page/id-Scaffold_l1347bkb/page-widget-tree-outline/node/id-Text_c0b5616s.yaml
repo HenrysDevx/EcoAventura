@@ -1,0 +1,14 @@
+key: Text_c0b5616s
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: ooaotfc7
+    selectable: false
+    textValue:
+      inputValue: " Maria Silva"
+    fontWeightValue:
+      inputValue: w600
+  expanded:
+    expandedType: EXPANDED

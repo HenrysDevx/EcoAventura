@@ -1,0 +1,26 @@
+key: Text_dy1ve2a1
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    translationIdentifier:
+      key: etwy5l54
+    selectable: false
+    textValue:
+      inputValue: Privacidade
+    colorValue:
+      inputValue:
+        value: "4294967295"
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,15 @@
+key: RichTextSpan_rbzfxalw
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: t4m1tt5h
+      textValue:
+        inputValue: "Você Marcou "
+      fontSizeValue:
+        inputValue: 14
+      colorValue:
+        inputValue:
+          value: "4278190080"

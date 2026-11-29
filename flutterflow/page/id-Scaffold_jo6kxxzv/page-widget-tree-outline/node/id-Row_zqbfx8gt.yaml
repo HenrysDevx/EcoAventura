@@ -1,0 +1,11 @@
+key: Row_zqbfx8gt
+type: Row
+props:
+  row: {}
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

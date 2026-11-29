@@ -1,0 +1,9 @@
+key: RichTextSpan_bmgmoc4u
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      translationIdentifier:
+        key: ell2yiot
+      textValue:
+        inputValue: .

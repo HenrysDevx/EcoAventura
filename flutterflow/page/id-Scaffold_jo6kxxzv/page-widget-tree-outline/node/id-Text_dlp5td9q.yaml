@@ -1,0 +1,19 @@
+key: Text_dlp5td9q
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: rziy6f5v
+    selectable: false
+    textValue:
+      inputValue: "Medalhas conquistadas:"
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,25 @@
+key: Text_ro7tpq40
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: nx7u2y8q
+    selectable: false
+    textValue:
+      inputValue: Responder 5 quizzes hoje! 📗
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 12
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 12
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

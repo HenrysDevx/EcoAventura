@@ -1,0 +1,21 @@
+key: Text_13n7crm1
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: renkqgg6
+    selectable: false
+    textValue:
+      inputValue: Objetivo
+    fontSizeValue:
+      inputValue: 18
+    fontWeightValue:
+      inputValue: w700
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

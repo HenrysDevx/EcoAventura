@@ -1,0 +1,8 @@
+key: Row_f67tapae
+type: Row
+props:
+  row:
+    listSpacing:
+      spacingValue:
+        inputValue: 4
+  padding: {}

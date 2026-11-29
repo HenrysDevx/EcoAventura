@@ -1,0 +1,21 @@
+key: Text_2kjnzz4s
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: nz3uvbog
+    selectable: false
+    textValue:
+      inputValue: Cadastro
+    fontSizeValue:
+      inputValue: 20
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

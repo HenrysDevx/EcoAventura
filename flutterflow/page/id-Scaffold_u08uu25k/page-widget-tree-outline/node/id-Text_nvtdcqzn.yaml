@@ -1,0 +1,20 @@
+key: Text_nvtdcqzn
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: 7oplmuaf
+    selectable: false
+    textValue:
+      inputValue: Zonas Regionais
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: -1
+  expanded:
+    expandedType: FLEXIBLE

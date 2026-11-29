@@ -1,0 +1,25 @@
+key: Text_26002nba
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: jzcgrpnk
+    selectable: false
+    textValue:
+      inputValue: "NIVEL:"
+    fontSizeValue:
+      inputValue: 16
+  alignment:
+    xValue:
+      inputValue: -1
+    yValue:
+      inputValue: -1
+  expanded:
+    expandedType: FLEXIBLE
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+valueKey: {}

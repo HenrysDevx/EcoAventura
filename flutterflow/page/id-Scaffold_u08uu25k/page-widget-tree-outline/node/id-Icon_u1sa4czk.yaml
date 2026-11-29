@@ -1,0 +1,15 @@
+key: Icon_u1sa4czk
+type: Icon
+props:
+  icon:
+    sizeValue:
+      inputValue: 20
+    colorValue:
+      inputValue:
+        value: "4281236786"
+    iconDataValue:
+      inputValue:
+        codePoint: 983508
+        family: MaterialIcons
+        matchTextDirection: false
+        name: star_rounded

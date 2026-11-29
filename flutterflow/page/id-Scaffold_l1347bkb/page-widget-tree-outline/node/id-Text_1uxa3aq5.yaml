@@ -1,0 +1,26 @@
+key: Text_1uxa3aq5
+type: Text
+props:
+  text:
+    themeStyle: BODY_LARGE
+    translationIdentifier:
+      key: s5wlif1q
+    selectable: false
+    textValue:
+      inputValue: Nível 12 - Guardião da Natureza
+    colorValue:
+      inputValue:
+        value: "4294967295"
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 4
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

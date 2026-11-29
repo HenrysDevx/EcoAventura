@@ -1,0 +1,30 @@
+fields:
+  - parameter:
+      identifier:
+        name: quizQuestoes
+        key: w7alczik
+      dataType:
+        listType:
+          scalarType: DataStruct
+        subType:
+          dataStructIdentifier:
+            name: Quiz_Questoes
+            key: h7ibr
+      description: ""
+    persisted: false
+    serializedDefaultValue:
+      - "{\"questao_texto\":\"O que significa a palavra \\\"reciclar\\\"?\",\"opcoes\":\"[\\\"Jogar tudo no mesmo lixo.\\\",\\\"Transformar materiais usados em coisas novas.\\\",\\\"Usar um produto uma única vez.\\\",\\\"Queimar o lixo.\\\"]\",\"correta_pergunta\":\"1\"}"
+      - "{\"questao_texto\":\"Por que é importante cuidar dos rios e lagos?\",\"opcoes\":\"[\\\"Porque eles não servem para nada.\\\",\\\"Porque eles são importantes para os animais e\\\\n para nós.\\\",\\\"Porque eles são feios e sujos.\\\",\\\"Porque podemos jogar lixo neles.\\\"]\",\"correta_pergunta\":\"1\"}"
+      - "{\"questao_texto\":\"Por que é importante separar o lixo reciclável do lixo comum?\",\"opcoes\":\"[\\\"Para facilitar o trabalho do caminhão de lixo.\\\",\\\"Para evitar multas.\\\",\\\"Para valorizar os materiais recicláveis e reduzir\\\\n o impacto ambiental.\\\",\\\"Para economizar espaço em casa.\\\"]\",\"correta_pergunta\":\"2\"}"
+      - "{\"questao_texto\":\"Para economizar energia, devemos:\",\"opcoes\":\"[\\\"Ligar todos os aparelhos ao mesmo tempo.\\\",\\\"Deixar as luzes acesas durante o dia.\\\",\\\"Usar lâmpadas queimadas.\\\",\\\"Apagar as luzes ao sair de um cômodo.\\\"]\",\"correta_pergunta\":\"3\"}"
+      - "{\"questao_texto\":\"O que é mais correto fazer com as pilhas usadas?\",\"opcoes\":\"[\\\"Jogar no vaso sanitário.\\\",\\\"Enterrar no quintal.\\\",\\\"Jogar no lixo comum.\\\",\\\"Levar para um local de coleta especial\\\"]\",\"correta_pergunta\":\"3\"}"
+  - parameter:
+      identifier:
+        name: login
+        key: ehv3vouh
+      dataType:
+        listType:
+          scalarType: String
+      description: ""
+    persisted: true
+securePersistedValues: false

@@ -1,0 +1,10 @@
+rootAction:
+  key: 0t0pxp9r
+  action:
+    key: zdhvm1vw
+  followUpAction:
+    key: fh9jwy09
+    action:
+      key: obymqtxu
+trigger:
+  triggerType: ON_TAP

@@ -1,0 +1,37 @@
+key: RichTextSpan_cfj29bv0
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: s0g5xpkx
+      textValue:
+        variable:
+          source: LOCAL_STATE
+          defaultValue:
+            serializedValue: .
+          baseVariable:
+            localState:
+              fieldIdentifier:
+                name: quizQuestoes
+                key: w7alczik
+              stateVariableType: APP_STATE
+          operations:
+            - listItemAtIndex:
+                type: SPECIFIED
+                index:
+                  variable:
+                    source: LOCAL_STATE
+                    baseVariable:
+                      localState:
+                        fieldIdentifier:
+                          name: indicedeperguntaatual
+                          key: y1rof
+                        stateVariableType: WIDGET_CLASS_STATE
+                    nodeKeyRef:
+                      key: Scaffold_rha5dcmw
+            - accessDataStructField:
+                fieldIdentifier:
+                  name: questao_texto
+                  key: dxwop

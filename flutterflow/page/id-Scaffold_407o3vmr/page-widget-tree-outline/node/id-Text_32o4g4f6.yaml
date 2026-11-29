@@ -1,0 +1,26 @@
+key: Text_32o4g4f6
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    translationIdentifier:
+      key: nm9fn04l
+    selectable: false
+    textValue:
+      inputValue: Termos de Uso
+    colorValue:
+      inputValue:
+        value: "4294967295"
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 0
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

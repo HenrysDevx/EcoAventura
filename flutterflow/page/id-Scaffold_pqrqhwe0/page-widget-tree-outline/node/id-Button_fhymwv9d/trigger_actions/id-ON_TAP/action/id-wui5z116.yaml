@@ -1,0 +1,8 @@
+auth:
+  type: RESET_PASSWORD
+  provider: EMAIL
+  emailFieldKeyRef:
+    key: TextField_5pjwg3is
+  passwordFieldKeyRef:
+    key: TextField_5gl4te3m
+key: wui5z116

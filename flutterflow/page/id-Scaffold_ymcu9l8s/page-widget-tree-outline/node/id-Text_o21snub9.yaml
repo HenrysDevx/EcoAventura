@@ -1,0 +1,34 @@
+key: Text_o21snub9
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    translationIdentifier:
+      key: jacqnmr0
+    selectable: false
+    textValue:
+      inputValue: Informações sobre o EcoAventura
+    fontSizeValue:
+      inputValue: 24
+    fontWeightValue:
+      inputValue: w700
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 0
+    topValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 0
+    bottomValue:
+      inputValue: 16
+  alignment:
+    xValue:
+      inputValue: 0
+    yValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

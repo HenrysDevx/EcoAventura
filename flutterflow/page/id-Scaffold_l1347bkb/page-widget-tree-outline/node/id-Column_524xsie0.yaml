@@ -1,0 +1,24 @@
+key: Column_524xsie0
+type: Column
+props:
+  column:
+    scrollable: true
+    primary: true
+    listSpacing:
+      spacingValue:
+        inputValue: 16
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 16
+  opacity:
+    opacityValue:
+      inputValue: 1

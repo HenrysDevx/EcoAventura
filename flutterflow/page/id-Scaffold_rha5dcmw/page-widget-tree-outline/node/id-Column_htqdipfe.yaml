@@ -1,0 +1,16 @@
+key: Column_htqdipfe
+type: Column
+props:
+  column:
+    primary: true
+    listSpacing: {}
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity:
+      animatedOpacityIsEnabled: true
+      opacityAnimationCurve: EASE_OUT
+      opacityAnimationDurationValue:
+        inputValue: 300
+valueKey: {}

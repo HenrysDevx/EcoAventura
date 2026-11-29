@@ -1,0 +1,12 @@
+key: RichTextSpan_v9eub1yc
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: 9fa2n42y
+      textValue:
+        inputValue: " Questões "
+      fontSizeValue:
+        inputValue: 14

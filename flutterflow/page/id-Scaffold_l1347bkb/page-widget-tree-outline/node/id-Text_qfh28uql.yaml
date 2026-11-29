@@ -1,0 +1,19 @@
+key: Text_qfh28uql
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: y1175nf3
+    selectable: false
+    textValue:
+      variable:
+        source: FIREBASE_AUTH_USER
+        baseVariable:
+          auth:
+            property: DISPLAY_NAME
+      mostRecentInputValue: " Você"
+    fontWeightValue:
+      inputValue: w600
+  expanded:
+    expandedType: EXPANDED

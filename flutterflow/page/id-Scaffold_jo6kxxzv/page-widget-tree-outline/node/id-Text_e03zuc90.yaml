@@ -1,0 +1,21 @@
+key: Text_e03zuc90
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: wb2g6vm0
+    selectable: false
+    textValue:
+      inputValue: Bronze
+    colorValue:
+      inputValue:
+        value: "4294967295"
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1
+name: Textprata

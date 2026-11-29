@@ -1,0 +1,11 @@
+navigate:
+  allowBack: true
+  passedParameters:
+    widgetClassNodeKeyRef:
+      key: Scaffold_oz0bpb72
+  isNavigateBack: false
+  transition:
+    transitionType: INSTANT
+  pageNodeKeyRef:
+    key: Scaffold_oz0bpb72
+key: qjkzijto

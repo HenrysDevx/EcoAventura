@@ -1,0 +1,6 @@
+rootAction:
+  key: dnk5xhdq
+  action:
+    key: 60wthuwj
+trigger:
+  triggerType: ON_TAP

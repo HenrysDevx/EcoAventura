@@ -1,0 +1,12 @@
+key: Text_p5m7fe28
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: uq8y7slu
+    selectable: false
+    textValue:
+      inputValue: "1"
+    fontWeightValue:
+      inputValue: w600

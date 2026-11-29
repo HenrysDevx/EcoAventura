@@ -1,0 +1,18 @@
+key: ListView_3mdyt50b
+type: ListView
+props:
+  listView:
+    axis: FF_AXIS_VERTICAL
+    primary: false
+    reorderable: false
+    shrinkWrapValue:
+      inputValue: true
+    reverseValue:
+      inputValue: false
+  padding:
+    leftValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+  expanded:
+    expandedType: UNEXPANDED

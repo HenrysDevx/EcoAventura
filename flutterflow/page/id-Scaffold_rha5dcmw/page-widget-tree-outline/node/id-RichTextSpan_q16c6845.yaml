@@ -1,0 +1,22 @@
+key: RichTextSpan_q16c6845
+type: RichTextSpan
+props:
+  richTextSpan:
+    textSpan:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: jmhoqjgt
+      textValue:
+        variable:
+          source: LOCAL_STATE
+          baseVariable:
+            localState:
+              fieldIdentifier:
+                name: quizQuestoes
+                key: w7alczik
+              stateVariableType: APP_STATE
+          operations:
+            - listNumItems: {}
+        mostRecentInputValue: "11 "
+      fontSizeValue:
+        inputValue: 14

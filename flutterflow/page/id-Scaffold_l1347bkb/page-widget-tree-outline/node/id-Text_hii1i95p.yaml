@@ -1,0 +1,19 @@
+key: Text_hii1i95p
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: qmik5ssg
+    selectable: false
+    textValue:
+      inputValue: Posição
+    fontWeightValue:
+      inputValue: w600
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

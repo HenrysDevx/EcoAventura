@@ -1,0 +1,13 @@
+key: Text_pvk63n1a
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: i5lznmwg
+    selectable: false
+    textValue:
+      inputValue: Zona Leste
+    colorValue:
+      inputValue:
+        themeColor: PRIMARY_TEXT

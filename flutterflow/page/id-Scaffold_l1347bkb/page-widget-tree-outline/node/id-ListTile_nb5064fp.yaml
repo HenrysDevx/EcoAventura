@@ -1,0 +1,35 @@
+key: ListTile_nb5064fp
+type: ListTile
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  listTile:
+    title:
+      themeStyle: BODY_LARGE
+      translationIdentifier:
+        key: pa4h4qab
+      textValue:
+        inputValue: Maria Silva
+    subtitle:
+      themeStyle: BODY_SMALL
+      translationIdentifier:
+        key: zs24ptx7
+      textValue:
+        inputValue: Nível 15 - Mestre Ecológico
+    contentPadding:
+      type: FF_PADDING_ONLY
+      leftValue:
+        inputValue: 16
+      topValue:
+        inputValue: 8
+      rightValue:
+        inputValue: 16
+      bottomValue:
+        inputValue: 8
+    denseValue:
+      inputValue: false
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,15 @@
+key: Tab_zhgx50xb
+type: Tab
+props:
+  tab:
+    text:
+      translationIdentifier:
+        key: 6bem07vr
+      textValue:
+        inputValue: Criar Conta
+  opacity:
+    opacityValue:
+      inputValue: 1
+      mostRecentInputValue: 1
+    animatedOpacity: {}
+parameterValues: {}

@@ -1,0 +1,20 @@
+node:
+  key: Scaffold_y40i3mgo
+  appBar:
+    key: AppBar_t2xgm1zf
+    leading:
+      key: IconButton_l0rye4pq
+    title:
+      key: Text_jgxd47en
+  body:
+    key: Column_4j3ezdhd
+    children:
+      - key: Container_z8wonxhg
+        children:
+          - key: Column_x7rm1r06
+            children:
+              - key: Text_jx2r67yp
+      - key: Row_e39aqq3c
+        children:
+          - key: TextField_sr91qw3u
+          - key: IconButton_4h7qaf9x

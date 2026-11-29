@@ -1,0 +1,10 @@
+key: Text_qo5du821
+type: Text
+props:
+  text:
+    themeStyle: TITLE_MEDIUM
+    translationIdentifier:
+      key: g25xhtve
+    selectable: false
+    textValue:
+      inputValue: 🌿

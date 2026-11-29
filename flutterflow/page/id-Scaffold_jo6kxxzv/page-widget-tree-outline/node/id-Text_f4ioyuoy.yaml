@@ -1,0 +1,17 @@
+key: Text_f4ioyuoy
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    translationIdentifier:
+      key: f78wb11g
+    selectable: false
+    textValue:
+      inputValue: 🌿 Missões básicas
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

@@ -1,0 +1,20 @@
+key: Text_c4eu8pix
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    translationIdentifier:
+      key: yka7oavp
+    selectable: false
+    textValue:
+      inputValue: Redes Sociais
+    colorValue:
+      inputValue:
+        value: "4294967295"
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  opacity:
+    opacityValue:
+      inputValue: 1

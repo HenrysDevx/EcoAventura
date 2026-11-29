@@ -1,0 +1,22 @@
+key: Column_r40rszw5
+type: Column
+props:
+  column:
+    crossAxisAlignment: cross_axis_start
+    scrollable: true
+    primary: true
+    minSizeValue:
+      inputValue: false
+  padding:
+    type: FF_PADDING_ONLY
+    leftValue:
+      inputValue: 16
+    topValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+    bottomValue:
+      inputValue: 24
+  opacity:
+    opacityValue:
+      inputValue: 1

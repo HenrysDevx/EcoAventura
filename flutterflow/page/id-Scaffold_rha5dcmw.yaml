@@ -1,0 +1,50 @@
+name: Quiztal
+description: ""
+node:
+  key: Scaffold_rha5dcmw
+classModel:
+  stateFields:
+    - parameter:
+        identifier:
+          name: indicedeperguntaatual
+          key: y1rof
+        dataType:
+          scalarType: Integer
+          nonNullable: true
+      serializedDefaultValue:
+        - "0"
+    - parameter:
+        identifier:
+          name: isAnswered
+          key: ryu0d
+        dataType:
+          scalarType: Boolean
+          nonNullable: true
+      serializedDefaultValue:
+        - "false"
+    - parameter:
+        identifier:
+          name: selectedOptions
+          key: t24lt
+        dataType:
+          scalarType: Integer
+    - parameter:
+        identifier:
+          name: score
+          key: wb5hb
+        dataType:
+          scalarType: Integer
+          nonNullable: true
+      serializedDefaultValue:
+        - "0"
+    - parameter:
+        identifier:
+          name: isQuizOver
+          key: fs500
+        defaultValue:
+          serializedValue: "false"
+        dataType:
+          scalarType: Boolean
+          nonNullable: true
+      serializedDefaultValue:
+        - "false"

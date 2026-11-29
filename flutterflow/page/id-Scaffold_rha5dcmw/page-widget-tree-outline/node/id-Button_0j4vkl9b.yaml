@@ -1,0 +1,31 @@
+key: Button_0j4vkl9b
+type: Button
+props:
+  button:
+    text:
+      themeStyle: TITLE_SMALL
+      translationIdentifier:
+        key: r51zoqfl
+      textValue:
+        inputValue: Reset
+      colorValue:
+        inputValue:
+          value: "4294967295"
+    borderRadius:
+      type: FF_BORDER_RADIUS_ALL
+      allValue:
+        inputValue: 0
+    innerPadding:
+      leftValue:
+        inputValue: 16
+      rightValue:
+        inputValue: 16
+    dimensions:
+      height:
+        pixelsValue:
+          inputValue: 35
+    elevationValue:
+      inputValue: 0
+    fillColorValue:
+      inputValue:
+        value: "4291569961"

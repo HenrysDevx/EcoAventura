@@ -1,0 +1,21 @@
+key: ListView_soc03rbq
+type: ListView
+props:
+  listView:
+    axis: FF_AXIS_VERTICAL
+    primary: false
+    shrinkWrapValue:
+      inputValue: true
+  padding:
+    type: FF_PADDING_ALL
+    leftValue:
+      inputValue: 16
+    rightValue:
+      inputValue: 16
+    allValue:
+      inputValue: 0
+  expanded:
+    expandedType: UNEXPANDED
+  opacity:
+    opacityValue:
+      inputValue: 1

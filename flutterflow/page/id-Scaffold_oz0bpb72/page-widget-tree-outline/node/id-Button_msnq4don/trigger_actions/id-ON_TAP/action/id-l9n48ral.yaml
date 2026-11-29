@@ -1,0 +1,11 @@
+auth:
+  type: CREATE_ACCOUNT
+  provider: GOOGLE
+  emailFieldKeyRef:
+    key: TextField_6n43aput
+  passwordFieldKeyRef:
+    key: TextField_1a5w4eb5
+  confirmPasswordFieldKeyRef:
+    key: TextField_4wszmn1f
+  disableAutoNavigate: true
+key: l9n48ral

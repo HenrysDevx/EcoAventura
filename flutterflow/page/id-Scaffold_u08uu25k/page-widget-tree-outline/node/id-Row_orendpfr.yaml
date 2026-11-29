@@ -1,0 +1,8 @@
+key: Row_orendpfr
+type: Row
+props:
+  row:
+    listSpacing:
+      spacingValue:
+        inputValue: 4
+  padding: {}

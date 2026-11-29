@@ -1,0 +1,17 @@
+key: Scaffold_g0kv36jk
+type: Scaffold
+props:
+  padding:
+    type: FF_PADDING_ALL
+    allValue:
+      inputValue: 0
+  scaffold:
+    safeArea: true
+    hideKeyboardOnTap: true
+    backgroundColorValue:
+      inputValue:
+        themeColor: SECONDARY_BACKGROUND
+  opacity:
+    opacityValue:
+      inputValue: 1
+name: Casdastronamepage

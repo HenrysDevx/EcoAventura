@@ -1,0 +1,4 @@
+name: Zonapage
+description: "Página de Zonas Regionais\nEssa página exibe uma lista das zonas geográficas da cidade, cada uma com seu nome, ícone e progresso de saneamento. Ideal para o usuário acompanhar como está a sua região e explorar as outras.\n\n📋 Conteúdo da Página:\nTítulo:\nZonas Regionais\n\nLista com as zonas (exemplo):\n\nZona Norte 🧭\n⭐⭐ (nível 2)\n[Ver detalhes]\n\nZona Sul 🌊\n⭐⭐⭐ (nível 3)\n[Ver detalhes]\n\nZona Leste 🌿\n⭐⭐⭐⭐ (nível 4)\n[Ver detalhes]\n\nZona Sudeste 🌞\n⭐ (nível 2)\n[Ver detalhes]\n\nZona Centro 🏙️\n⭐⭐⭐⭐ (nível 4)\n[Ver detalhes]\n\nCada item pode ter:\n\nNome da zona\n\nÍcone\/emoji correspondente\n\nBarra de progresso ou estrelas (nível 1 a 5)\n\nBotão: Ver detalhes → leva para a página de detalhes da zona"
+node:
+  key: Scaffold_u08uu25k
