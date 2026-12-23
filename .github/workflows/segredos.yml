@@ -1,0 +1,53 @@
+name: Varredura de segredos
+
+# Este repositório já publicou uma chave do Gemini por engano. A varredura
+# que deixou passar não usava -i, e a constante era `_kGeminiApiKey` — com
+# maiúscula no meio. Daí a checagem abaixo ser sempre insensível a maiúsculas.
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  segredos:
+    name: Procurar chaves no código
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Procurar padrões de credencial
+        run: |
+          set -u
+          achou=0
+
+          # As chaves do Firebase (google-services.json, GoogleService-Info.plist,
+          # firebase_config.dart) são identificadores públicos do cliente,
+          # protegidos por regras de segurança e não por sigilo. Ficam de fora.
+          ignorar='(^|/)(google-services\.json|GoogleService-Info\.plist|firebase_config\.dart|authentication\.yaml)$'
+
+          # Varre só o que está versionado: artefatos locais de ferramenta
+          # não entram, e o que o .gitignore cobre fica de fora por definição.
+          procurar() {
+            nome="$1"; padrao="$2"
+            while IFS= read -r arquivo; do
+              echo "$arquivo" | grep -qE "$ignorar" && continue
+              echo "::error file=$arquivo::possível $nome"
+              achou=1
+            done < <(git ls-files -z | xargs -0 grep -liE "$padrao" 2>/dev/null)
+          }
+
+          procurar "chave Google/Gemini"  'AIza[0-9A-Za-z_-]{35}'
+          procurar "chave OpenAI"         'sk-[A-Za-z0-9]{20,}'
+          procurar "token GitHub"         'gh[pousr]_[A-Za-z0-9]{30,}'
+          procurar "token Slack"          'xox[baprs]-[A-Za-z0-9-]{10,}'
+          procurar "chave privada"        '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+          procurar "senha em código"      '(password|senha|secret)[\"'"'"' ]*[:=][\"'"'"' ]*[A-Za-z0-9!@#$%^&*_-]{8,}'
+
+          if [ "$achou" -eq 1 ]; then
+            echo
+            echo "Credencial encontrada no código. Ela não deve ser commitada:"
+            echo "use secret do servidor, variável de ambiente ou a Edge Function."
+            exit 1
+          fi
+          echo "Nenhuma credencial encontrada."

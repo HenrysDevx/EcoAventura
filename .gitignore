@@ -14,3 +14,17 @@ build/
 # Ambiente
 .env
 .env.local
+
+# Artefatos de ferramentas de agente. Guardam trechos do que foi lido,
+# chaves incluídas — foi assim que a chave do Gemini se espalhou. Nunca
+# devem ser commitados.
+.claude-flow/
+.swarm/
+.hive-mind/
+ruvector.db
+agentdb.rvf
+agentdb.rvf.idmap.json
+
+# Segredos locais
+.env
+.env.local

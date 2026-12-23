@@ -57,7 +57,7 @@ class ApigiminiCall {
     return ApiManager.instance.makeApiCall(
       callName: 'APIGIMINI',
       apiUrl:
-          'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyCOXbnXqyhwhE4gUsBv5uILxpHPDHLKbtA',
+          'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent',
       callType: ApiCallType.POST,
       headers: {
         'Content-Type': 'application/json',

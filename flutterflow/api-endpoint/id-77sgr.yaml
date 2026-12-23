@@ -1,7 +1,7 @@
 identifier:
   name: APIGIMINI
   key: 77sgr
-url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyCOXbnXqyhwhE4gUsBv5uILxpHPDHLKbtA
+url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
 callType: POST
 variables:
   - identifier:

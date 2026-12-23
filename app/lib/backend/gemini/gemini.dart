@@ -5,14 +5,18 @@ import 'dart:typed_data';
 import 'package:http/http.dart' as http;
 import '/flutter_flow/flutter_flow_util.dart';
 
-const _kGeminiApiKey = 'AIzaSyCOXbnXqyhwhE4gUsBv5uILxpHPDHLKbtA';
+// A chave saiu do código: num APK ela é extraível, e foi assim que a
+// anterior vazou. As perguntas da tela passam agora pela Edge Function
+// `agente-ambiental`, que guarda a chave no servidor.
+// Ver docs/AGENTE-AMBIENTAL.md.
+const _kGeminiApiKey = String.fromEnvironment('GEMINI_API_KEY');
 
 Future<String?> geminiGenerateText(
   BuildContext context,
   String prompt,
 ) async {
   final model =
-      GenerativeModel(model: 'gemini-1.5-pro', apiKey: _kGeminiApiKey);
+      GenerativeModel(model: 'gemini-2.0-flash', apiKey: _kGeminiApiKey);
   final content = [Content.text(prompt)];
 
   try {
@@ -32,7 +36,7 @@ Future<String?> geminiCountTokens(
   String prompt,
 ) async {
   final model =
-      GenerativeModel(model: 'gemini-1.5-pro', apiKey: _kGeminiApiKey);
+      GenerativeModel(model: 'gemini-2.0-flash', apiKey: _kGeminiApiKey);
   final content = [Content.text(prompt)];
 
   try {
@@ -69,7 +73,7 @@ Future<String?> geminiTextFromImage(
   );
 
   final model =
-      GenerativeModel(model: 'gemini-1.5-flash', apiKey: _kGeminiApiKey);
+      GenerativeModel(model: 'gemini-2.0-flash', apiKey: _kGeminiApiKey);
   final imageBytes = uploadImageBytes != null
       ? uploadImageBytes.bytes
       : await loadImageBytesFromUrl(imageNetworkUrl!);

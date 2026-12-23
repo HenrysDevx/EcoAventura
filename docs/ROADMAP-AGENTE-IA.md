@@ -1,5 +1,9 @@
 # Roadmap — Agente de IA no app
 
+> **Resolvido em 23/12/2026.** A implementação e os passos de publicação
+> estão em [`AGENTE-AMBIENTAL.md`](AGENTE-AMBIENTAL.md). Este documento fica
+> como registro do diagnóstico.
+
 Registro da análise feita em 29/11/2026, para retomar depois.
 
 ## Estado hoje: a integração não funciona
