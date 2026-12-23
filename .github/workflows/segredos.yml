@@ -42,7 +42,10 @@ jobs:
           procurar "token GitHub"         'gh[pousr]_[A-Za-z0-9]{30,}'
           procurar "token Slack"          'xox[baprs]-[A-Za-z0-9-]{10,}'
           procurar "chave privada"        '-----BEGIN [A-Z ]*PRIVATE KEY-----'
-          procurar "senha em código"      '(password|senha|secret)[\"'"'"' ]*[:=][\"'"'"' ]*[A-Za-z0-9!@#$%^&*_-]{8,}'
+          # Exige aspas e 12+ caracteres: `password: password` é passagem de
+          # variável, não segredo, e um padrão frouxo que grita sempre acaba
+          # sendo ignorado.
+          procurar "senha literal"        '(password|senha|secret|api_?key)[ ]*[:=][ ]*[\"'"'"'][A-Za-z0-9!@#$%^&*_+/-]{12,}[\"'"'"']'
 
           if [ "$achou" -eq 1 ]; then
             echo
