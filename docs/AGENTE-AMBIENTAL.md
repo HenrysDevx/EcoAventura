@@ -130,8 +130,21 @@ A chave revogada saiu dos arquivos, mas continua nos commits antigos. Como já
 foi revogada, isso é higiene, não emergência. Para apagar de vez é preciso
 reescrever o histórico, o que muda todos os hashes:
 
+Pegue a chave antiga de um commit anterior — ela não é repetida aqui, porque
+a varredura da CI (com razão) reprova qualquer arquivo que a contenha:
+
 ```bash
-git filter-repo --replace-text <(echo 'AIzaSyCOXbnXqyhwhE4gUsBv5uILxpHPDHLKbtA==>CHAVE_REMOVIDA')
+git log -S AIzaSy --oneline -- flutterflow/gemini.yaml
+```
+
+```bash
+git show <commit>:flutterflow/gemini.yaml
+```
+
+Com ela em mãos:
+
+```bash
+echo 'CHAVE_ANTIGA==>CHAVE_REMOVIDA' > /tmp/trocas.txt && git filter-repo --replace-text /tmp/trocas.txt
 ```
 
 Depois é preciso forçar o push e avisar quem tenha clone. Se o repositório é
