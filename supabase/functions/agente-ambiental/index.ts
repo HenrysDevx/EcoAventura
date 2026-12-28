@@ -7,6 +7,13 @@
 // Além disso a função faz o que o cliente não tem como fazer sozinho: exige
 // usuário autenticado, limita quantas perguntas cada um faz por hora e fixa o
 // comportamento do agente num system prompt que o app não pode alterar.
+//
+// Quem autentica é o FIREBASE, não o Supabase Auth: o app entra por Firebase e
+// usa o Supabase só como banco. Por isso a função não chama auth.getUser(),
+// que procuraria o usuário em auth.users e não acharia ninguém — devolvendo
+// 401 para todo mundo. Ela pergunta ao banco quem é o dono do token
+// (public.usuario_atual), porque quem verifica a assinatura do token do
+// Firebase é o Supabase, via Third-Party Auth. Ver docs/AGENTE-AMBIENTAL.md.
 
 import { createClient } from 'jsr:@supabase/supabase-js@2';
 
@@ -73,13 +80,19 @@ Deno.serve(async (req) => {
   // 1. Exigir usuário autenticado. Sem isso qualquer um na internet gastaria
   //    a cota do projeto só por conhecer a URL.
   const autorizacao = req.headers.get('Authorization') ?? '';
+  if (!autorizacao.startsWith('Bearer ')) {
+    return responder({ erro: 'não autenticado' }, 401);
+  }
   const supabase = createClient(
     Deno.env.get('SUPABASE_URL')!,
     Deno.env.get('SUPABASE_ANON_KEY')!,
     { global: { headers: { Authorization: autorizacao } } },
   );
-  const { data: { user }, error: erroAuth } = await supabase.auth.getUser();
-  if (erroAuth || !user) return responder({ erro: 'não autenticado' }, 401);
+
+  // Quem é o dono deste token, na opinião do banco. Se o token for inválido,
+  // de outro projeto Firebase ou não existir, isto volta nulo ou erro.
+  const { data: usuario, error: erroAuth } = await supabase.rpc('usuario_atual');
+  if (erroAuth || !usuario) return responder({ erro: 'não autenticado' }, 401);
 
   // 2. Ler a pergunta.
   let pergunta: string;
@@ -97,10 +110,12 @@ Deno.serve(async (req) => {
   // 3. Limitar por usuário. Conta as perguntas da última hora e recusa acima
   //    do teto, para um usuário só não esgotar a cota de todos.
   const umaHoraAtras = new Date(Date.now() - 3_600_000).toISOString();
+  // Sem filtro por usuário: a política de RLS já devolve só as linhas de quem
+  // está chamando. Filtrar aqui seria repetir no cliente uma regra que o banco
+  // aplica de qualquer jeito.
   const { count } = await supabase
     .from('agente_consultas')
     .select('id', { count: 'exact', head: true })
-    .eq('user_id', user.id)
     .gte('criado_em', umaHoraAtras);
 
   if ((count ?? 0) >= LIMITE_POR_HORA) {
@@ -148,8 +163,10 @@ Deno.serve(async (req) => {
     });
   }
 
-  // 5. Registrar para o limite da próxima vez. A pergunta não é guardada.
-  await supabase.from('agente_consultas').insert({ user_id: user.id });
+  // 5. Registrar para o limite da próxima vez. A pergunta não é guardada, e o
+  //    user_id vem do padrão da coluna (o sub do token verificado): a função
+  //    não envia o campo, logo não tem como gravar em nome de outro.
+  await supabase.from('agente_consultas').insert({});
 
   return responder({ resposta: texto });
 });
